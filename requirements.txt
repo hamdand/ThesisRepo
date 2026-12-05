@@ -1,0 +1,18 @@
+# Python 3.13 (Chapter 3: analyses after the supervisor's review were run with Python 3.13)
+# Versions marked [Ch3] are those recorded in Chapter 3 (Section 3.11) for the post-review environment,
+# or, where that list has no entry, for the original experiments. Versions marked [current] were not
+# recorded in Chapter 3 and are the current releases on PyPI on 22 November 2026.
+numpy==2.5.3                            # [Ch3]
+pandas==3.0.5                           # [Ch3]
+scipy==1.18.1                           # [Ch3]
+scikit-learn==1.9.1                     # [Ch3]
+xgboost==3.4.1                          # [Ch3]
+lightgbm==4.7.0                         # [Ch3]
+shap==0.54.1                            # [Ch3]
+statsmodels==0.15.0                     # [Ch3]
+adversarial-robustness-toolbox==1.20.1  # [Ch3]
+catboost==1.2.10                        # [Ch3, original experiments]
+skl2onnx==1.20.0                        # [Ch3, original experiments]
+onnx==1.23.2                            # [Ch3, original experiments]
+onnxmltools==1.16.0                     # [current]
+onnxruntime==1.32.0                     # [current]

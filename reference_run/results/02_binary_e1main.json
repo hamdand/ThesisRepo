@@ -1,0 +1,338 @@
+{
+ "variant": "e1main",
+ "n_records": 39089,
+ "n_benign_groups": 29298,
+ "largest_benign_group": 1,
+ "models": {
+  "XGB": {
+   "acc": 99.98209214868633,
+   "acc_wilson": [
+    99.96303630276444,
+    99.99132501210828
+   ],
+   "acc_clusterboot": [
+    99.96475229291505,
+    99.9948835201198
+   ],
+   "bal": 99.97785340345419,
+   "bal_fold_sd": 0.0287899869596459,
+   "macro_f1": 99.9761541494543,
+   "recall": 99.96935961597386,
+   "recall_progboot": [
+    99.91829189191918,
+    100.0
+   ],
+   "fpr": 0.01365280906546522,
+   "fpr_wilson": [
+    0.005309434858295049,
+    0.03510256053569924
+   ],
+   "auc": 0.9999904760815118,
+   "TP": 9788,
+   "FN": 3,
+   "FP": 4,
+   "TN": 29294,
+   "prog_full": 995,
+   "progs": 997
+  },
+  "Stack": {
+   "acc": 99.98976694210647,
+   "acc_wilson": [
+    99.9736888994403,
+    99.99602049394525
+   ],
+   "acc_clusterboot": [
+    99.97932506646094,
+    99.99746469749718
+   ],
+   "bal": 99.98637333639158,
+   "bal_fold_sd": 0.011546252847027944,
+   "macro_f1": 99.98637333639158,
+   "recall": 99.97957307731589,
+   "recall_progboot": [
+    99.94873372295704,
+    100.0
+   ],
+   "fpr": 0.00682640453273261,
+   "fpr_wilson": [
+    0.0018720663066163306,
+    0.02488890989931295
+   ],
+   "auc": 0.9999988217114024,
+   "TP": 9789,
+   "FN": 2,
+   "FP": 2,
+   "TN": 29296,
+   "prog_full": 995,
+   "progs": 997
+  },
+  "RF": {
+   "acc": 99.98720867763309,
+   "acc_wilson": [
+    99.97005717539315,
+    99.99453619182145
+   ],
+   "acc_clusterboot": [
+    99.97451847838614,
+    99.99743191688714
+   ],
+   "bal": 99.98806686479624,
+   "bal_fold_sd": 0.023868711799117648,
+   "macro_f1": 99.9829684076445,
+   "recall": 99.98978653865795,
+   "recall_progboot": [
+    99.96891682626405,
+    100.0
+   ],
+   "fpr": 0.01365280906546522,
+   "fpr_wilson": [
+    0.005309434858295049,
+    0.03510256053569924
+   ],
+   "auc": 0.9999993655369089,
+   "TP": 9790,
+   "FN": 1,
+   "FP": 4,
+   "TN": 29294,
+   "prog_full": 996,
+   "progs": 997
+  },
+  "LightGBM": {
+   "acc": 99.97441735526618,
+   "acc_wilson": [
+    99.95291026511902,
+    99.98610297124085
+   ],
+   "acc_clusterboot": [
+    99.95163739219335,
+    99.9900072401977
+   ],
+   "bal": 99.96253321144111,
+   "bal_fold_sd": 0.0425968389252773,
+   "macro_f1": 99.96593102408158,
+   "recall": 99.9387192319477,
+   "recall_progboot": [
+    99.85728520493603,
+    99.98988673139159
+   ],
+   "fpr": 0.01365280906546522,
+   "fpr_wilson": [
+    0.005309434858295049,
+    0.03510256053569924
+   ],
+   "auc": 0.9999978281840344,
+   "TP": 9785,
+   "FN": 6,
+   "FP": 4,
+   "TN": 29294,
+   "prog_full": 993,
+   "progs": 997
+  },
+  "LogReg": {
+   "acc": 99.92836859474532,
+   "acc_wilson": [
+    99.89649104867915,
+    99.95043371660367
+   ],
+   "acc_clusterboot": [
+    99.89757233633004,
+    99.95403193338022
+   ],
+   "bal": 99.92841426150598,
+   "bal_fold_sd": 0.03554591667703446,
+   "macro_f1": 99.90465872263226,
+   "recall": 99.92850577060565,
+   "recall_progboot": [
+    99.85728629767291,
+    99.97967490000545
+   ],
+   "fpr": 0.0716772475936924,
+   "fpr_wilson": [
+    0.04688823600679692,
+    0.10955742248574991
+   ],
+   "auc": 0.999989011935917,
+   "TP": 9784,
+   "FN": 7,
+   "FP": 21,
+   "TN": 29277,
+   "prog_full": 991,
+   "progs": 997
+  }
+ },
+ "stable_core": [
+  "pslist.avg_threads",
+  "ldrmodules.not_in_load_avg",
+  "svcscan.process_services",
+  "svcscan.nactive",
+  "malfind.uniqueInjections",
+  "pslist.nproc",
+  "callbacks.ncallbacks",
+  "handles.ndesktop",
+  "psxview.not_in_ethread_pool_false_avg",
+  "malfind.commitCharge",
+  "psxview.not_in_deskthrd_false_avg",
+  "ldrmodules.not_in_init_avg",
+  "psxview.not_in_session_false_avg",
+  "psxview.not_in_pslist_false_avg",
+  "malfind.ninjections",
+  "handles.ndirectory"
+ ],
+ "n_distinct_selected": 24,
+ "fold_params": [
+  {
+   "colsample_bytree": 0.8178354388302489,
+   "learning_rate": 0.25574126615509196,
+   "max_depth": 3.0,
+   "n_estimators": 109.0,
+   "subsample": 0.8944515616153591
+  },
+  {
+   "colsample_bytree": 0.7440267672451338,
+   "learning_rate": 0.05493142058757541,
+   "max_depth": 3.0,
+   "n_estimators": 171.0,
+   "subsample": 0.8036682181129142
+  },
+  {
+   "colsample_bytree": 0.7898964021023569,
+   "learning_rate": 0.102043364277774,
+   "max_depth": 3.0,
+   "n_estimators": 216.0,
+   "subsample": 0.8587426282831117
+  },
+  {
+   "colsample_bytree": 0.7280654492396336,
+   "learning_rate": 0.21760238623668682,
+   "max_depth": 4.0,
+   "n_estimators": 267.0,
+   "subsample": 0.8359516903366387
+  },
+  {
+   "colsample_bytree": 0.7324580148661691,
+   "learning_rate": 0.07272031993989585,
+   "max_depth": 3.0,
+   "n_estimators": 251.0,
+   "subsample": 0.7542161784416666
+  }
+ ],
+ "fold_sel": [
+  [
+   "pslist.avg_threads",
+   "ldrmodules.not_in_load_avg",
+   "svcscan.process_services",
+   "svcscan.nactive",
+   "malfind.uniqueInjections",
+   "pslist.nproc",
+   "callbacks.ncallbacks",
+   "handles.ndesktop",
+   "psxview.not_in_ethread_pool_false_avg",
+   "malfind.commitCharge",
+   "psxview.not_in_deskthrd_false_avg",
+   "psxview.not_in_csrss_handles_false_avg",
+   "ldrmodules.not_in_init_avg",
+   "psxview.not_in_session_false_avg",
+   "psxview.not_in_pslist_false_avg",
+   "malfind.ninjections",
+   "psxview.not_in_ethread_pool",
+   "handles.ndirectory",
+   "malfind.protection",
+   "pslist.nppid"
+  ],
+  [
+   "pslist.avg_threads",
+   "ldrmodules.not_in_load_avg",
+   "svcscan.process_services",
+   "malfind.uniqueInjections",
+   "svcscan.nactive",
+   "handles.ndesktop",
+   "psxview.not_in_ethread_pool_false_avg",
+   "pslist.nproc",
+   "callbacks.ncallbacks",
+   "psxview.not_in_deskthrd_false_avg",
+   "ldrmodules.not_in_init_avg",
+   "psxview.not_in_pslist_false_avg",
+   "malfind.ninjections",
+   "psxview.not_in_session_false_avg",
+   "malfind.commitCharge",
+   "malfind.protection",
+   "handles.ndirectory",
+   "psxview.not_in_pspcid_list_false_avg",
+   "pslist.nppid",
+   "psxview.not_in_deskthrd"
+  ],
+  [
+   "pslist.avg_threads",
+   "ldrmodules.not_in_load_avg",
+   "svcscan.process_services",
+   "svcscan.nactive",
+   "malfind.uniqueInjections",
+   "pslist.nproc",
+   "handles.ndesktop",
+   "psxview.not_in_ethread_pool_false_avg",
+   "callbacks.ncallbacks",
+   "malfind.ninjections",
+   "handles.ndirectory",
+   "psxview.not_in_session_false_avg",
+   "psxview.not_in_deskthrd_false_avg",
+   "ldrmodules.not_in_init_avg",
+   "psxview.not_in_pslist_false_avg",
+   "psxview.not_in_csrss_handles_false_avg",
+   "malfind.commitCharge",
+   "psxview.not_in_ethread_pool",
+   "pslist.nppid",
+   "malfind.protection"
+  ],
+  [
+   "pslist.avg_threads",
+   "ldrmodules.not_in_load_avg",
+   "svcscan.process_services",
+   "svcscan.nactive",
+   "malfind.uniqueInjections",
+   "pslist.nproc",
+   "psxview.not_in_ethread_pool_false_avg",
+   "handles.ndesktop",
+   "callbacks.ncallbacks",
+   "psxview.not_in_deskthrd_false_avg",
+   "malfind.commitCharge",
+   "psxview.not_in_pslist_false_avg",
+   "handles.ndirectory",
+   "psxview.not_in_csrss_handles_false_avg",
+   "malfind.ninjections",
+   "malfind.protection",
+   "ldrmodules.not_in_init_avg",
+   "psxview.not_in_session_false_avg",
+   "pslist.nppid",
+   "callbacks.ngeneric"
+  ],
+  [
+   "pslist.avg_threads",
+   "ldrmodules.not_in_load_avg",
+   "svcscan.process_services",
+   "svcscan.nactive",
+   "malfind.uniqueInjections",
+   "handles.ndesktop",
+   "callbacks.ncallbacks",
+   "psxview.not_in_csrss_handles_false_avg",
+   "psxview.not_in_ethread_pool_false_avg",
+   "ldrmodules.not_in_init_avg",
+   "psxview.not_in_pslist_false_avg",
+   "psxview.not_in_deskthrd_false_avg",
+   "malfind.ninjections",
+   "pslist.nproc",
+   "handles.ndirectory",
+   "malfind.commitCharge",
+   "psxview.not_in_session_false_avg",
+   "ldrmodules.not_in_mem_avg",
+   "callbacks.ngeneric",
+   "psxview.not_in_deskthrd"
+  ]
+ ],
+ "fold_mi20": [
+  null,
+  null,
+  null,
+  null,
+  null
+ ]
+}

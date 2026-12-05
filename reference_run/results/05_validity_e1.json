@@ -1,0 +1,234 @@
+{
+ "peeling": [
+  {
+   "removed": 0,
+   "kept": 52,
+   "acc": 99.95650950395252,
+   "bal": 99.91998583766826,
+   "recall": 99.84679807986927,
+   "fpr": 0.006826404532733754
+  },
+  {
+   "removed": 19,
+   "kept": 33,
+   "acc": 99.96674256184605,
+   "bal": 99.9506131489659,
+   "recall": 99.9182923092636,
+   "fpr": 0.017066011331834385
+  },
+  {
+   "removed": 21,
+   "kept": 31,
+   "acc": 99.96674256184605,
+   "bal": 99.95741340804156,
+   "recall": 99.9387192319477,
+   "fpr": 0.02389241586456814
+  },
+  {
+   "removed": 23,
+   "kept": 29,
+   "acc": 99.9590677684259,
+   "bal": 99.94889347510419,
+   "recall": 99.92850577060565,
+   "fpr": 0.030718820397301894
+  },
+  {
+   "removed": 25,
+   "kept": 27,
+   "acc": 99.94115991711223,
+   "bal": 99.913146360407,
+   "recall": 99.85701154121132,
+   "fpr": 0.030718820397301894
+  },
+  {
+   "removed": 27,
+   "kept": 25,
+   "acc": 99.92325206579856,
+   "bal": 99.88759963432337,
+   "recall": 99.81615769584312,
+   "fpr": 0.04095842719639142
+  },
+  {
+   "removed": 29,
+   "kept": 23,
+   "acc": 99.7134743789813,
+   "bal": 99.5130494032913,
+   "recall": 99.11142886324176,
+   "fpr": 0.08533005665916082
+  },
+  {
+   "removed": 31,
+   "kept": 21,
+   "acc": 97.71291156079715,
+   "bal": 96.13840959443732,
+   "recall": 92.98335205801246,
+   "fpr": 0.7065328691378214
+  },
+  {
+   "removed": 33,
+   "kept": 19,
+   "acc": 95.35419171633963,
+   "bal": 92.42624187034029,
+   "recall": 86.55908487386375,
+   "fpr": 1.7066011331831499
+  },
+  {
+   "removed": 35,
+   "kept": 17,
+   "acc": 94.80928138350943,
+   "bal": 91.38951018047972,
+   "recall": 84.53681952813808,
+   "fpr": 1.757799167178642
+  },
+  {
+   "removed": 37,
+   "kept": 15,
+   "acc": 94.8271892348231,
+   "bal": 91.48305949732018,
+   "recall": 84.78194260034726,
+   "fpr": 1.8158236057068788
+  },
+  {
+   "removed": 39,
+   "kept": 13,
+   "acc": 94.19273964542454,
+   "bal": 90.63820635359845,
+   "recall": 83.5154733939332,
+   "fpr": 2.239060686736294
+  },
+  {
+   "removed": 40,
+   "kept": 12,
+   "acc": 93.93435493361304,
+   "bal": 90.34003484624684,
+   "recall": 83.1375753242774,
+   "fpr": 2.4575056317837407
+  },
+  {
+   "removed": 41,
+   "kept": 11,
+   "acc": 86.22886233978869,
+   "bal": 75.49918266163806,
+   "recall": 53.998570115412114,
+   "fpr": 3.0002047921359853
+  },
+  {
+   "removed": 42,
+   "kept": 10,
+   "acc": 86.29026068714984,
+   "bal": 75.61154380912913,
+   "recall": 54.21305280359514,
+   "fpr": 2.9899651853368847
+  },
+  {
+   "removed": 43,
+   "kept": 9,
+   "acc": 86.29026068714984,
+   "bal": 75.61154380912913,
+   "recall": 54.21305280359514,
+   "fpr": 2.9899651853368847
+  },
+  {
+   "removed": 44,
+   "kept": 8,
+   "acc": 85.69930159379876,
+   "bal": 74.57809459424966,
+   "recall": 52.29292207128996,
+   "fpr": 3.136732882790638
+  }
+ ],
+ "n_rho_ge08": 5,
+ "n_rho_ge06": 14,
+ "substitutes": [
+  {
+   "f": "pslist.avg_threads",
+   "cv_rule_acc": 94.48182353091663,
+   "max_rho_with_19": 0.9280260015361058,
+   "most_corr": "pslist.avg_handlers"
+  },
+  {
+   "f": "malfind.uniqueInjections",
+   "cv_rule_acc": 94.01621939676123,
+   "max_rho_with_19": 0.5374403104601579,
+   "most_corr": "svcscan.shared_process_services"
+  },
+  {
+   "f": "ldrmodules.not_in_mem_avg",
+   "cv_rule_acc": 91.66261608125048,
+   "max_rho_with_19": 0.9084876690356694,
+   "most_corr": "ldrmodules.not_in_mem"
+  },
+  {
+   "f": "ldrmodules.not_in_load_avg",
+   "cv_rule_acc": 91.66261608125048,
+   "max_rho_with_19": 0.9084756086552662,
+   "most_corr": "ldrmodules.not_in_load"
+  },
+  {
+   "f": "svcscan.nactive",
+   "cv_rule_acc": 91.40934789838575,
+   "max_rho_with_19": 0.7416747695478888,
+   "most_corr": "ldrmodules.not_in_init"
+  },
+  {
+   "f": "malfind.commitCharge",
+   "cv_rule_acc": 90.27092020773108,
+   "max_rho_with_19": 0.7541187674216049,
+   "most_corr": "handles.nkey"
+  },
+  {
+   "f": "callbacks.ncallbacks",
+   "cv_rule_acc": 87.74847143697716,
+   "max_rho_with_19": 0.8764213713946809,
+   "most_corr": "svcscan.nservices"
+  },
+  {
+   "f": "handles.ndesktop",
+   "cv_rule_acc": 82.8698610862391,
+   "max_rho_with_19": 0.7359292680712068,
+   "most_corr": "ldrmodules.not_in_init"
+  },
+  {
+   "f": "svcscan.process_services",
+   "cv_rule_acc": 81.40653380746502,
+   "max_rho_with_19": 0.9609187017957409,
+   "most_corr": "svcscan.nservices"
+  },
+  {
+   "f": "handles.ndirectory",
+   "cv_rule_acc": 81.31443628642329,
+   "max_rho_with_19": 0.6776516324786394,
+   "most_corr": "handles.ntimer"
+  },
+  {
+   "f": "pslist.nproc",
+   "cv_rule_acc": 79.4289953695413,
+   "max_rho_with_19": 0.6189650827404142,
+   "most_corr": "ldrmodules.not_in_init"
+  },
+  {
+   "f": "pslist.nppid",
+   "cv_rule_acc": 78.33917470388089,
+   "max_rho_with_19": 0.7816518127350198,
+   "most_corr": "svcscan.nservices"
+  },
+  {
+   "f": "malfind.protection",
+   "cv_rule_acc": 77.68937552764204,
+   "max_rho_with_19": 0.722866605783546,
+   "most_corr": "ldrmodules.not_in_init"
+  },
+  {
+   "f": "malfind.ninjections",
+   "cv_rule_acc": 77.68937552764204,
+   "max_rho_with_19": 0.7158398647626659,
+   "most_corr": "ldrmodules.not_in_init"
+  },
+  {
+   "f": "psxview.not_in_deskthrd_false_avg",
+   "cv_rule_acc": 75.36391312133848,
+   "max_rho_with_19": 0.4872551644072143,
+   "most_corr": "dlllist.ndlls"
+  }
+ ]
+}

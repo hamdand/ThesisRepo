@@ -1,0 +1,86 @@
+{
+ "note": "XGB_vs_XGB_MI20 and brier_diff_* are RECONSTRUCTED (original code not saved); the other entries are s1.py.",
+ "RF_vs_Stack": {
+  "a_right_b_wrong": 4,
+  "b_right_a_wrong": 0,
+  "mcnemar_exact_p": 0.125,
+  "diff_pp": 0.010233057893527242,
+  "boot95": [
+   0.0,
+   0.025697048501665393
+  ],
+  "discordant_groups": 2
+ },
+ "Stack_vs_XGB": {
+  "a_right_b_wrong": 12,
+  "b_right_a_wrong": 2,
+  "mcnemar_exact_p": 0.012939453125,
+  "diff_pp": 0.025582644733812554,
+  "boot95": [
+   -0.005150437867921684,
+   0.06836594081134252
+  ],
+  "discordant_groups": 4
+ },
+ "RF_vs_XGB": {
+  "a_right_b_wrong": 14,
+  "b_right_a_wrong": 0,
+  "mcnemar_exact_p": 0.0001220703125,
+  "diff_pp": 0.035815702627339796,
+  "boot95": [
+   0.0,
+   0.08697009977002867
+  ],
+  "discordant_groups": 3
+ },
+ "XGB_vs_XGB_MI20": {
+  "a_right_b_wrong": 8,
+  "b_right_a_wrong": 0,
+  "mcnemar_exact_p": 0.0078125,
+  "diff_pp": 0.020466115787054484,
+  "boot95": [
+   0.0025686454441312093,
+   0.04625034945401955
+  ],
+  "discordant_groups": 5
+ },
+ "cal_Stack": {
+  "brier": 0.0001489779350317588,
+  "ece": 0.00022933593142287142,
+  "n_uncertain": 16
+ },
+ "cal_RF": {
+  "brier": 0.00017840171005767465,
+  "ece": 0.0005581280326093496,
+  "n_uncertain": 118
+ },
+ "cal_XGB": {
+  "brier": 0.0003517155633946044,
+  "ece": 0.0003112680974698517,
+  "n_uncertain": 20
+ },
+ "cal_LightGBM": {
+  "brier": 0.0004665290359493444,
+  "ece": 0.00047859299343105033,
+  "n_uncertain": 3
+ },
+ "cal_LogReg": {
+  "brier": 0.0003648677985400183,
+  "ece": 0.0006060092891198003,
+  "n_uncertain": 103
+ },
+ "brier_diff_RF_minus_Stack": {
+  "diff": 2.942377502591586e-05,
+  "boot95": [
+   -5.542990813309751e-05,
+   0.00010764727797851509
+  ]
+ },
+ "brier_diff_XGB_minus_Stack": {
+  "diff": 0.00020273762836284562,
+  "boot95": [
+   -4.5009354825721514e-05,
+   0.0005474841048101381
+  ]
+ }
+}

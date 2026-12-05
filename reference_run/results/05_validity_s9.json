@@ -1,0 +1,35 @@
+{
+ "size": {
+  "rf_trees": 300,
+  "rf_nodes": 8248,
+  "rf_pickle_bytes": 752460,
+  "xgb_trees": 109,
+  "xgb_nodes": 527,
+  "stack_pickle_bytes": 221904,
+  "mlp_params": 3521
+ },
+ "python_timing_indicative_Stack_b1_ms": {
+  "median": 0.5209005000779143,
+  "mean": 0.5723424866725205
+ },
+ "python_timing_indicative_Stack_b256_ms": {
+  "median": 1.4444080002249393,
+  "mean": 1.4586923099886917
+ },
+ "python_timing_indicative_RF_b1_ms": {
+  "median": 14.342872000042917,
+  "mean": 15.880414386673086
+ },
+ "python_timing_indicative_RF_b256_ms": {
+  "median": 15.924017499855836,
+  "mean": 16.12185010002122
+ },
+ "python_timing_indicative_XGB_b1_ms": {
+  "median": 0.12214750017847109,
+  "mean": 0.14559076665288254
+ },
+ "python_timing_indicative_XGB_b256_ms": {
+  "median": 0.3010139998878003,
+  "mean": 0.32539623996399314
+ }
+}

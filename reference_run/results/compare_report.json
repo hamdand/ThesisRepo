@@ -1,0 +1,5006 @@
+{
+ "summary": {
+  "MATCH": 696,
+  "DIFF": 0,
+  "MISSING": 0,
+  "ERROR": 0
+ },
+ "rows": [
+  {
+   "item": "Sec 3.3 records (ransomware + benign)",
+   "file": "01_data_prep.json",
+   "expected": 39089,
+   "obtained": 39089,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 3.3 benign records",
+   "file": "01_data_prep.json",
+   "expected": 29298,
+   "obtained": 29298,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 3.3 features used",
+   "file": "01_data_prep.json",
+   "expected": 52,
+   "obtained": 52,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 3.3 constant features",
+   "file": "01_data_prep.json",
+   "expected": [
+    "handles.nport",
+    "pslist.nprocs64bit",
+    "svcscan.interactive_process_services"
+   ],
+   "obtained": [
+    "handles.nport",
+    "pslist.nprocs64bit",
+    "svcscan.interactive_process_services"
+   ],
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Ako programs",
+   "file": "01_data_prep.json",
+   "expected": 200,
+   "obtained": 200,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Ako snapshots",
+   "file": "01_data_prep.json",
+   "expected": 2000,
+   "obtained": 2000,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Ako programs with snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 200,
+   "obtained": 200,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Conti programs",
+   "file": "01_data_prep.json",
+   "expected": 200,
+   "obtained": 200,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Conti snapshots",
+   "file": "01_data_prep.json",
+   "expected": 1988,
+   "obtained": 1988,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Conti programs with snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 199,
+   "obtained": 199,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Maze programs",
+   "file": "01_data_prep.json",
+   "expected": 176,
+   "obtained": 176,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Maze snapshots",
+   "file": "01_data_prep.json",
+   "expected": 1958,
+   "obtained": 1958,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Maze programs with snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 175,
+   "obtained": 175,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Pysa programs",
+   "file": "01_data_prep.json",
+   "expected": 192,
+   "obtained": 192,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Pysa snapshots",
+   "file": "01_data_prep.json",
+   "expected": 1717,
+   "obtained": 1717,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Pysa programs with snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 167,
+   "obtained": 167,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Shade programs",
+   "file": "01_data_prep.json",
+   "expected": 229,
+   "obtained": 229,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Shade snapshots",
+   "file": "01_data_prep.json",
+   "expected": 2128,
+   "obtained": 2128,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Shade programs with snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 211,
+   "obtained": 211,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Total programs",
+   "file": "01_data_prep.json",
+   "expected": 997,
+   "obtained": 997,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Total snapshots",
+   "file": "01_data_prep.json",
+   "expected": 9791,
+   "obtained": 9791,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.1 Total programs with snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 952,
+   "obtained": 952,
+   "status": "MATCH"
+  },
+  {
+   "item": "S4 programs without snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 45,
+   "obtained": 45,
+   "status": "MATCH"
+  },
+  {
+   "item": "S4 programs with repeated snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 29,
+   "obtained": 29,
+   "status": "MATCH"
+  },
+  {
+   "item": "S4 repeated snapshot-1 pairs identical",
+   "file": "01_data_prep.json",
+   "expected": 29,
+   "obtained": 29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 extra duplicate copies, ransomware",
+   "file": "01_data_prep.json",
+   "expected": 268,
+   "obtained": 268,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 extra duplicate copies, benign",
+   "file": "01_data_prep.json",
+   "expected": 67,
+   "obtained": 67,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 benign records in duplicate vectors",
+   "file": "01_data_prep.json",
+   "expected": 85,
+   "obtained": 85,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 benign duplicate vectors",
+   "file": "01_data_prep.json",
+   "expected": 18,
+   "obtained": 18,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.1 features with single-rule accuracy >= 99%",
+   "file": "01_data_prep.json",
+   "expected": 6,
+   "obtained": 6,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.1 features with single-rule accuracy >= 95%",
+   "file": "01_data_prep.json",
+   "expected": 19,
+   "obtained": 19,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 median nservices at snapshot 1..10",
+   "file": "01_data_prep.json",
+   "expected": [
+    389.0
+   ],
+   "obtained": [
+    389.0
+   ],
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 programs with >1 snapshot",
+   "file": "01_data_prep.json",
+   "expected": 988,
+   "obtained": 988,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 programs with no change in nservices",
+   "file": "01_data_prep.json",
+   "expected": 886,
+   "obtained": 886,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 changed programs ending higher",
+   "file": "01_data_prep.json",
+   "expected": 82,
+   "obtained": 82,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 service tuple at snapshot 1, Ako %",
+   "file": "01_data_prep.json",
+   "expected": 93.5,
+   "obtained": 93.5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 service tuple at snapshot 1, Conti %",
+   "file": "01_data_prep.json",
+   "expected": 89.9,
+   "obtained": 89.9,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 service tuple at snapshot 1, Maze %",
+   "file": "01_data_prep.json",
+   "expected": 92.3,
+   "obtained": 92.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 service tuple at snapshot 1, Pysa %",
+   "file": "01_data_prep.json",
+   "expected": 94.3,
+   "obtained": 94.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 service tuple at snapshot 1, Shade %",
+   "file": "01_data_prep.json",
+   "expected": 88.2,
+   "obtained": 88.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 service tuple, benign records",
+   "file": "01_data_prep.json",
+   "expected": 15,
+   "obtained": 15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 pslist.nproc median benign",
+   "file": "01_data_prep.json",
+   "expected": 42.0,
+   "obtained": 42.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 pslist.nproc median snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 42.0,
+   "obtained": 42.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 dlllist.ndlls median benign",
+   "file": "01_data_prep.json",
+   "expected": 2086.0,
+   "obtained": 2086.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 dlllist.ndlls median snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 1616.0,
+   "obtained": 1616.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 handles.nhandles median benign",
+   "file": "01_data_prep.json",
+   "expected": 12185.0,
+   "obtained": 12185.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.2 handles.nhandles median snapshot 1",
+   "file": "01_data_prep.json",
+   "expected": 8763.0,
+   "obtained": 8763.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 hashes under >1 family",
+   "file": "01_data_prep.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 snapshots sharing vector with other family",
+   "file": "01_data_prep.json",
+   "expected": 6,
+   "obtained": 6,
+   "status": "MATCH"
+  },
+  {
+   "item": "Dataset SHA-256 (checkpoint)",
+   "file": "01_data_prep.json",
+   "expected": "624ecb6c9229cf62bd3b8f65d23a2b132760e6bada458aa46eee134a313840c4",
+   "obtained": "624ecb6c9229cf62bd3b8f65d23a2b132760e6bada458aa46eee134a313840c4",
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF accuracy %",
+   "file": "02_binary_base7.json",
+   "expected": 99.992,
+   "obtained": 99.992,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF accuracy CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.982,
+   "obtained": 99.982,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF accuracy CI high",
+   "file": "02_binary_base7.json",
+   "expected": 100.0,
+   "obtained": 100.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF balanced acc %",
+   "file": "02_binary_base7.json",
+   "expected": 99.991,
+   "obtained": 99.991,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF balanced acc fold SD",
+   "file": "02_binary_base7.json",
+   "expected": 0.011,
+   "obtained": 0.011,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF macro-F1 %",
+   "file": "02_binary_base7.json",
+   "expected": 99.99,
+   "obtained": 99.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF recall %",
+   "file": "02_binary_base7.json",
+   "expected": 99.99,
+   "obtained": 99.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF recall CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.97,
+   "obtained": 99.97,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF recall CI high",
+   "file": "02_binary_base7.json",
+   "expected": 100.0,
+   "obtained": 100.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF FPR %",
+   "file": "02_binary_base7.json",
+   "expected": 0.0068,
+   "obtained": 0.0068,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF FPR CI low",
+   "file": "02_binary_base7.json",
+   "expected": 0.0019,
+   "obtained": 0.0019,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF FPR CI high",
+   "file": "02_binary_base7.json",
+   "expected": 0.0249,
+   "obtained": 0.0249,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF TP",
+   "file": "02_binary_base7.json",
+   "expected": 9790,
+   "obtained": 9790,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF FN",
+   "file": "02_binary_base7.json",
+   "expected": 1,
+   "obtained": 1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 RF FP",
+   "file": "02_binary_base7.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack accuracy %",
+   "file": "02_binary_base7.json",
+   "expected": 99.982,
+   "obtained": 99.982,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack accuracy CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.964,
+   "obtained": 99.964,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack accuracy CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.997,
+   "obtained": 99.997,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack balanced acc %",
+   "file": "02_binary_base7.json",
+   "expected": 99.971,
+   "obtained": 99.971,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack balanced acc fold SD",
+   "file": "02_binary_base7.json",
+   "expected": 0.036,
+   "obtained": 0.036,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack macro-F1 %",
+   "file": "02_binary_base7.json",
+   "expected": 99.976,
+   "obtained": 99.976,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack recall %",
+   "file": "02_binary_base7.json",
+   "expected": 99.949,
+   "obtained": 99.949,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack recall CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.88,
+   "obtained": 99.88,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack recall CI high",
+   "file": "02_binary_base7.json",
+   "expected": 100.0,
+   "obtained": 100.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack FPR %",
+   "file": "02_binary_base7.json",
+   "expected": 0.0068,
+   "obtained": 0.0068,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack FPR CI low",
+   "file": "02_binary_base7.json",
+   "expected": 0.0019,
+   "obtained": 0.0019,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack FPR CI high",
+   "file": "02_binary_base7.json",
+   "expected": 0.0249,
+   "obtained": 0.0249,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack TP",
+   "file": "02_binary_base7.json",
+   "expected": 9786,
+   "obtained": 9786,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack FN",
+   "file": "02_binary_base7.json",
+   "expected": 5,
+   "obtained": 5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 Stack FP",
+   "file": "02_binary_base7.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB accuracy %",
+   "file": "02_binary_base7.json",
+   "expected": 99.957,
+   "obtained": 99.957,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB accuracy CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.909,
+   "obtained": 99.909,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB accuracy CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.992,
+   "obtained": 99.992,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB balanced acc %",
+   "file": "02_binary_base7.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB balanced acc fold SD",
+   "file": "02_binary_base7.json",
+   "expected": 0.148,
+   "obtained": 0.148,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB macro-F1 %",
+   "file": "02_binary_base7.json",
+   "expected": 99.942,
+   "obtained": 99.942,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB recall %",
+   "file": "02_binary_base7.json",
+   "expected": 99.847,
+   "obtained": 99.847,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB recall CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.65,
+   "obtained": 99.65,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB recall CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.99,
+   "obtained": 99.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB FPR %",
+   "file": "02_binary_base7.json",
+   "expected": 0.0068,
+   "obtained": 0.0068,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB FPR CI low",
+   "file": "02_binary_base7.json",
+   "expected": 0.0019,
+   "obtained": 0.0019,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB FPR CI high",
+   "file": "02_binary_base7.json",
+   "expected": 0.0249,
+   "obtained": 0.0249,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB TP",
+   "file": "02_binary_base7.json",
+   "expected": 9776,
+   "obtained": 9776,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB FN",
+   "file": "02_binary_base7.json",
+   "expected": 15,
+   "obtained": 15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB FP",
+   "file": "02_binary_base7.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 accuracy %",
+   "file": "02_binary_base7.json",
+   "expected": 99.957,
+   "obtained": 99.957,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 accuracy CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.909,
+   "obtained": 99.909,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 accuracy CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.992,
+   "obtained": 99.992,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 balanced acc %",
+   "file": "02_binary_base7.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 balanced acc fold SD",
+   "file": "02_binary_base7.json",
+   "expected": 0.148,
+   "obtained": 0.148,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 macro-F1 %",
+   "file": "02_binary_base7.json",
+   "expected": 99.942,
+   "obtained": 99.942,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 recall %",
+   "file": "02_binary_base7.json",
+   "expected": 99.847,
+   "obtained": 99.847,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 recall CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.65,
+   "obtained": 99.65,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 recall CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.99,
+   "obtained": 99.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 FPR %",
+   "file": "02_binary_base7.json",
+   "expected": 0.0068,
+   "obtained": 0.0068,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 FPR CI low",
+   "file": "02_binary_base7.json",
+   "expected": 0.0019,
+   "obtained": 0.0019,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 FPR CI high",
+   "file": "02_binary_base7.json",
+   "expected": 0.0249,
+   "obtained": 0.0249,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 TP",
+   "file": "02_binary_base7.json",
+   "expected": 9776,
+   "obtained": 9776,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 FN",
+   "file": "02_binary_base7.json",
+   "expected": 15,
+   "obtained": 15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_ALL52 FP",
+   "file": "02_binary_base7.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg accuracy %",
+   "file": "02_binary_base7.json",
+   "expected": 99.954,
+   "obtained": 99.954,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg accuracy CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.928,
+   "obtained": 99.928,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg accuracy CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.977,
+   "obtained": 99.977,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg balanced acc %",
+   "file": "02_binary_base7.json",
+   "expected": 99.942,
+   "obtained": 99.942,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg balanced acc fold SD",
+   "file": "02_binary_base7.json",
+   "expected": 0.045,
+   "obtained": 0.045,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg macro-F1 %",
+   "file": "02_binary_base7.json",
+   "expected": 99.939,
+   "obtained": 99.939,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg recall %",
+   "file": "02_binary_base7.json",
+   "expected": 99.918,
+   "obtained": 99.918,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg recall CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.83,
+   "obtained": 99.83,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg recall CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.98,
+   "obtained": 99.98,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg FPR %",
+   "file": "02_binary_base7.json",
+   "expected": 0.0341,
+   "obtained": 0.0341,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg FPR CI low",
+   "file": "02_binary_base7.json",
+   "expected": 0.0185,
+   "obtained": 0.0185,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg FPR CI high",
+   "file": "02_binary_base7.json",
+   "expected": 0.0628,
+   "obtained": 0.0628,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg TP",
+   "file": "02_binary_base7.json",
+   "expected": 9783,
+   "obtained": 9783,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg FN",
+   "file": "02_binary_base7.json",
+   "expected": 8,
+   "obtained": 8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LogReg FP",
+   "file": "02_binary_base7.json",
+   "expected": 10,
+   "obtained": 10,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM accuracy %",
+   "file": "02_binary_base7.json",
+   "expected": 99.951,
+   "obtained": 99.951,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM accuracy CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.903,
+   "obtained": 99.903,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM accuracy CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.987,
+   "obtained": 99.987,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM balanced acc %",
+   "file": "02_binary_base7.json",
+   "expected": 99.913,
+   "obtained": 99.913,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM balanced acc fold SD",
+   "file": "02_binary_base7.json",
+   "expected": 0.144,
+   "obtained": 0.144,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM macro-F1 %",
+   "file": "02_binary_base7.json",
+   "expected": 99.935,
+   "obtained": 99.935,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM recall %",
+   "file": "02_binary_base7.json",
+   "expected": 99.837,
+   "obtained": 99.837,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM recall CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.64,
+   "obtained": 99.64,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM recall CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.98,
+   "obtained": 99.98,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM FPR %",
+   "file": "02_binary_base7.json",
+   "expected": 0.0102,
+   "obtained": 0.0102,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM FPR CI low",
+   "file": "02_binary_base7.json",
+   "expected": 0.0035,
+   "obtained": 0.0035,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM FPR CI high",
+   "file": "02_binary_base7.json",
+   "expected": 0.0301,
+   "obtained": 0.0301,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM TP",
+   "file": "02_binary_base7.json",
+   "expected": 9775,
+   "obtained": 9775,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM FN",
+   "file": "02_binary_base7.json",
+   "expected": 16,
+   "obtained": 16,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 LightGBM FP",
+   "file": "02_binary_base7.json",
+   "expected": 3,
+   "obtained": 3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 accuracy %",
+   "file": "02_binary_base7.json",
+   "expected": 99.936,
+   "obtained": 99.936,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 accuracy CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.883,
+   "obtained": 99.883,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 accuracy CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.977,
+   "obtained": 99.977,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 balanced acc %",
+   "file": "02_binary_base7.json",
+   "expected": 99.879,
+   "obtained": 99.879,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 balanced acc fold SD",
+   "file": "02_binary_base7.json",
+   "expected": 0.217,
+   "obtained": 0.217,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 macro-F1 %",
+   "file": "02_binary_base7.json",
+   "expected": 99.915,
+   "obtained": 99.915,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 recall %",
+   "file": "02_binary_base7.json",
+   "expected": 99.765,
+   "obtained": 99.765,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 recall CI low",
+   "file": "02_binary_base7.json",
+   "expected": 99.55,
+   "obtained": 99.55,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 recall CI high",
+   "file": "02_binary_base7.json",
+   "expected": 99.93,
+   "obtained": 99.93,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 FPR %",
+   "file": "02_binary_base7.json",
+   "expected": 0.0068,
+   "obtained": 0.0068,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 FPR CI low",
+   "file": "02_binary_base7.json",
+   "expected": 0.0019,
+   "obtained": 0.0019,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 FPR CI high",
+   "file": "02_binary_base7.json",
+   "expected": 0.0249,
+   "obtained": 0.0249,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 TP",
+   "file": "02_binary_base7.json",
+   "expected": 9768,
+   "obtained": 9768,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 FN",
+   "file": "02_binary_base7.json",
+   "expected": 23,
+   "obtained": 23,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.5 XGB_MI20 FP",
+   "file": "02_binary_base7.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.4 Stack programs with all snapshots detected",
+   "file": "02_binary_base7.json",
+   "expected": 994,
+   "obtained": 994,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.4 RF programs with all snapshots detected",
+   "file": "02_binary_base7.json",
+   "expected": 996,
+   "obtained": 996,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.4 XGB programs with all snapshots detected",
+   "file": "02_binary_base7.json",
+   "expected": 993,
+   "obtained": 993,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.4 stable core (10 features)",
+   "file": "02_binary_base7.json",
+   "expected": [
+    "callbacks.ncallbacks",
+    "dlllist.avg_dlls_per_proc",
+    "handles.avg_handles_per_proc",
+    "handles.nevent",
+    "handles.nmutant",
+    "handles.nthread",
+    "ldrmodules.not_in_load",
+    "pslist.avg_threads",
+    "svcscan.nservices",
+    "svcscan.process_services"
+   ],
+   "obtained": [
+    "callbacks.ncallbacks",
+    "dlllist.avg_dlls_per_proc",
+    "handles.avg_handles_per_proc",
+    "handles.nevent",
+    "handles.nmutant",
+    "handles.nthread",
+    "ldrmodules.not_in_load",
+    "pslist.avg_threads",
+    "svcscan.nservices",
+    "svcscan.process_services"
+   ],
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.3 distinct features selected over the 5 folds",
+   "file": "02_binary_base7.json",
+   "expected": 29,
+   "obtained": 29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 0 n_estimators",
+   "file": "02_binary_base7.json",
+   "expected": 109,
+   "obtained": 109,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 0 max_depth",
+   "file": "02_binary_base7.json",
+   "expected": 3,
+   "obtained": 3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 0 learning_rate",
+   "file": "02_binary_base7.json",
+   "expected": 0.2557,
+   "obtained": 0.2557,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 1 n_estimators",
+   "file": "02_binary_base7.json",
+   "expected": 122,
+   "obtained": 122,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 1 max_depth",
+   "file": "02_binary_base7.json",
+   "expected": 4,
+   "obtained": 4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 1 learning_rate",
+   "file": "02_binary_base7.json",
+   "expected": 0.2467,
+   "obtained": 0.2467,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 2 n_estimators",
+   "file": "02_binary_base7.json",
+   "expected": 216,
+   "obtained": 216,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 2 max_depth",
+   "file": "02_binary_base7.json",
+   "expected": 3,
+   "obtained": 3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 2 learning_rate",
+   "file": "02_binary_base7.json",
+   "expected": 0.102,
+   "obtained": 0.102,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 3 n_estimators",
+   "file": "02_binary_base7.json",
+   "expected": 100,
+   "obtained": 100,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 3 max_depth",
+   "file": "02_binary_base7.json",
+   "expected": 3,
+   "obtained": 3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 3 learning_rate",
+   "file": "02_binary_base7.json",
+   "expected": 0.2212,
+   "obtained": 0.2212,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 4 n_estimators",
+   "file": "02_binary_base7.json",
+   "expected": 204,
+   "obtained": 204,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 4 max_depth",
+   "file": "02_binary_base7.json",
+   "expected": 4,
+   "obtained": 4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint App. A fold 4 learning_rate",
+   "file": "02_binary_base7.json",
+   "expected": 0.1778,
+   "obtained": 0.1778,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 records after removing duplicates",
+   "file": "02_binary_dedup.json",
+   "expected": 38754,
+   "obtained": 38754,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 dedup Stack accuracy %",
+   "file": "02_binary_dedup.json",
+   "expected": 99.992,
+   "obtained": 99.992,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 dedup RF accuracy %",
+   "file": "02_binary_dedup.json",
+   "expected": 99.987,
+   "obtained": 99.987,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 dedup XGB accuracy %",
+   "file": "02_binary_dedup.json",
+   "expected": 99.99,
+   "obtained": 99.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 dedup Stack FN",
+   "file": "02_binary_dedup.json",
+   "expected": 1,
+   "obtained": 1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 dedup Stack FP",
+   "file": "02_binary_dedup.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 dedup Stack CI low",
+   "file": "02_binary_dedup.json",
+   "expected": 99.982,
+   "obtained": 99.982,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.5 dedup Stack CI high",
+   "file": "02_binary_dedup.json",
+   "expected": 100.0,
+   "obtained": 100.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main Stack accuracy %",
+   "file": "02_binary_e1main.json",
+   "expected": 99.99,
+   "obtained": 99.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main Stack FN",
+   "file": "02_binary_e1main.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main Stack FP",
+   "file": "02_binary_e1main.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main RF accuracy %",
+   "file": "02_binary_e1main.json",
+   "expected": 99.987,
+   "obtained": 99.987,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main RF FN",
+   "file": "02_binary_e1main.json",
+   "expected": 1,
+   "obtained": 1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main RF FP",
+   "file": "02_binary_e1main.json",
+   "expected": 4,
+   "obtained": 4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main XGB accuracy %",
+   "file": "02_binary_e1main.json",
+   "expected": 99.982,
+   "obtained": 99.982,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main XGB FN",
+   "file": "02_binary_e1main.json",
+   "expected": 3,
+   "obtained": 3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main XGB FP",
+   "file": "02_binary_e1main.json",
+   "expected": 4,
+   "obtained": 4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main LightGBM accuracy %",
+   "file": "02_binary_e1main.json",
+   "expected": 99.974,
+   "obtained": 99.974,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main LightGBM FN",
+   "file": "02_binary_e1main.json",
+   "expected": 6,
+   "obtained": 6,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main LightGBM FP",
+   "file": "02_binary_e1main.json",
+   "expected": 4,
+   "obtained": 4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main LogReg accuracy %",
+   "file": "02_binary_e1main.json",
+   "expected": 99.928,
+   "obtained": 99.928,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main LogReg FN",
+   "file": "02_binary_e1main.json",
+   "expected": 7,
+   "obtained": 7,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1main LogReg FP",
+   "file": "02_binary_e1main.json",
+   "expected": 21,
+   "obtained": 21,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold Stack accuracy %",
+   "file": "02_binary_e1fold.json",
+   "expected": 99.99,
+   "obtained": 99.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold Stack FN",
+   "file": "02_binary_e1fold.json",
+   "expected": 1,
+   "obtained": 1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold Stack FP",
+   "file": "02_binary_e1fold.json",
+   "expected": 3,
+   "obtained": 3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold RF accuracy %",
+   "file": "02_binary_e1fold.json",
+   "expected": 99.985,
+   "obtained": 99.985,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold RF FN",
+   "file": "02_binary_e1fold.json",
+   "expected": 1,
+   "obtained": 1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold RF FP",
+   "file": "02_binary_e1fold.json",
+   "expected": 5,
+   "obtained": 5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold XGB accuracy %",
+   "file": "02_binary_e1fold.json",
+   "expected": 99.987,
+   "obtained": 99.987,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold XGB FN",
+   "file": "02_binary_e1fold.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold XGB FP",
+   "file": "02_binary_e1fold.json",
+   "expected": 5,
+   "obtained": 5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold LightGBM accuracy %",
+   "file": "02_binary_e1fold.json",
+   "expected": 99.974,
+   "obtained": 99.974,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold LightGBM FN",
+   "file": "02_binary_e1fold.json",
+   "expected": 5,
+   "obtained": 5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold LightGBM FP",
+   "file": "02_binary_e1fold.json",
+   "expected": 5,
+   "obtained": 5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold LogReg accuracy %",
+   "file": "02_binary_e1fold.json",
+   "expected": 99.931,
+   "obtained": 99.931,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold LogReg FN",
+   "file": "02_binary_e1fold.json",
+   "expected": 9,
+   "obtained": 9,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.16 e1fold LogReg FP",
+   "file": "02_binary_e1fold.json",
+   "expected": 18,
+   "obtained": 18,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gdup benign groups",
+   "file": "02_binary_gdup.json",
+   "expected": 29231,
+   "obtained": 29231,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gdup largest benign group",
+   "file": "02_binary_gdup.json",
+   "expected": 11,
+   "obtained": 11,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gdup Stack accuracy %",
+   "file": "02_binary_gdup.json",
+   "expected": 99.992,
+   "obtained": 99.992,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gdup Stack FP",
+   "file": "02_binary_gdup.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gdup RF FP",
+   "file": "02_binary_gdup.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gdup XGB FP",
+   "file": "02_binary_gdup.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc01 benign groups",
+   "file": "02_binary_gc01.json",
+   "expected": 6733,
+   "obtained": 6733,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc01 largest benign group",
+   "file": "02_binary_gc01.json",
+   "expected": 997,
+   "obtained": 997,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc01 Stack accuracy %",
+   "file": "02_binary_gc01.json",
+   "expected": 99.992,
+   "obtained": 99.992,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc01 Stack FP",
+   "file": "02_binary_gc01.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc01 RF FP",
+   "file": "02_binary_gc01.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc01 XGB FP",
+   "file": "02_binary_gc01.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc025 benign groups",
+   "file": "02_binary_gc025.json",
+   "expected": 3640,
+   "obtained": 3640,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc025 largest benign group",
+   "file": "02_binary_gc025.json",
+   "expected": 1214,
+   "obtained": 1214,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc025 Stack accuracy %",
+   "file": "02_binary_gc025.json",
+   "expected": 99.977,
+   "obtained": 99.977,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc025 Stack FP",
+   "file": "02_binary_gc025.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc025 RF FP",
+   "file": "02_binary_gc025.json",
+   "expected": 30,
+   "obtained": 30,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gc025 XGB FP",
+   "file": "02_binary_gc025.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gk200 benign groups",
+   "file": "02_binary_gk200.json",
+   "expected": 200,
+   "obtained": 200,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gk200 largest benign group",
+   "file": "02_binary_gk200.json",
+   "expected": 1030,
+   "obtained": 1030,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gk200 Stack accuracy %",
+   "file": "02_binary_gk200.json",
+   "expected": 99.926,
+   "obtained": 99.926,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gk200 Stack FP",
+   "file": "02_binary_gk200.json",
+   "expected": 25,
+   "obtained": 25,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gk200 RF FP",
+   "file": "02_binary_gk200.json",
+   "expected": 41,
+   "obtained": 41,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 gk200 XGB FP",
+   "file": "02_binary_gk200.json",
+   "expected": 22,
+   "obtained": 22,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 note gk200 Stack accuracy Wilson low",
+   "file": "02_binary_gk200.json",
+   "expected": 99.893,
+   "obtained": 99.893,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 note gk200 Stack accuracy Wilson high",
+   "file": "02_binary_gk200.json",
+   "expected": 99.948,
+   "obtained": 99.948,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.18 note gk200 Stack recall %",
+   "file": "02_binary_gk200.json",
+   "expected": 99.959,
+   "obtained": 99.959,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Ako programs with snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 200,
+   "obtained": 200,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Ako detected at snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 200,
+   "obtained": 200,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Ako all snapshots detected",
+   "file": "03_lofo.json",
+   "expected": 198,
+   "obtained": 198,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Ako benign false positives",
+   "file": "03_lofo.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Ako benign test records",
+   "file": "03_lofo.json",
+   "expected": 5859,
+   "obtained": 5859,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Conti programs with snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 199,
+   "obtained": 199,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Conti detected at snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 199,
+   "obtained": 199,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Conti all snapshots detected",
+   "file": "03_lofo.json",
+   "expected": 200,
+   "obtained": 200,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Conti benign false positives",
+   "file": "03_lofo.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Conti benign test records",
+   "file": "03_lofo.json",
+   "expected": 5859,
+   "obtained": 5859,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Maze programs with snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 175,
+   "obtained": 175,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Maze detected at snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 175,
+   "obtained": 175,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Maze all snapshots detected",
+   "file": "03_lofo.json",
+   "expected": 176,
+   "obtained": 176,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Maze benign false positives",
+   "file": "03_lofo.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Maze benign test records",
+   "file": "03_lofo.json",
+   "expected": 5859,
+   "obtained": 5859,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Pysa programs with snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 167,
+   "obtained": 167,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Pysa detected at snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 167,
+   "obtained": 167,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Pysa all snapshots detected",
+   "file": "03_lofo.json",
+   "expected": 191,
+   "obtained": 191,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Pysa benign false positives",
+   "file": "03_lofo.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Pysa benign test records",
+   "file": "03_lofo.json",
+   "expected": 5859,
+   "obtained": 5859,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Shade programs with snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 211,
+   "obtained": 211,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Shade detected at snapshot 1",
+   "file": "03_lofo.json",
+   "expected": 211,
+   "obtained": 211,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Shade all snapshots detected",
+   "file": "03_lofo.json",
+   "expected": 229,
+   "obtained": 229,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Shade benign false positives",
+   "file": "03_lofo.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.7 Shade benign test records",
+   "file": "03_lofo.json",
+   "expected": 5859,
+   "obtained": 5859,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.5 Stack snapshot hits (of 9,791)",
+   "file": "03_lofo.json",
+   "expected": 9782,
+   "obtained": 9782,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.5 RF snapshot hits",
+   "file": "03_lofo.json",
+   "expected": 9790,
+   "obtained": 9790,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.5 XGB snapshot hits",
+   "file": "03_lofo.json",
+   "expected": 9785,
+   "obtained": 9785,
+   "status": "MATCH"
+  },
+  {
+   "item": "S4 detected at earliest available snapshot (of 997)",
+   "file": "03_lofo.json",
+   "expected": 996,
+   "obtained": 996,
+   "status": "MATCH"
+  },
+  {
+   "item": "S4 programs without snapshot 1 detected (of 45)",
+   "file": "03_lofo.json",
+   "expected": 44,
+   "obtained": 44,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 kNN_k15 test accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 39.06,
+   "obtained": 39.06,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 kNN_k15 SD",
+   "file": "04_family_ladder.json",
+   "expected": 2.38,
+   "obtained": 2.38,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 kNN_k15 training accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 52.92,
+   "obtained": 52.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 DeepMLP test accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 41.0,
+   "obtained": 41.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 DeepMLP SD",
+   "file": "04_family_ladder.json",
+   "expected": 2.86,
+   "obtained": 2.86,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 DeepMLP training accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 59.66,
+   "obtained": 59.66,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 ExtraTrees test accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 43.58,
+   "obtained": 43.58,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 ExtraTrees SD",
+   "file": "04_family_ladder.json",
+   "expected": 1.7,
+   "obtained": 1.7,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 ExtraTrees training accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 99.97,
+   "obtained": 99.97,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 CatBoost test accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 44.96,
+   "obtained": 44.96,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 CatBoost SD",
+   "file": "04_family_ladder.json",
+   "expected": 2.98,
+   "obtained": 2.98,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 CatBoost training accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 69.49,
+   "obtained": 69.49,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 RandomForest test accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 45.93,
+   "obtained": 45.93,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 RandomForest SD",
+   "file": "04_family_ladder.json",
+   "expected": 2.59,
+   "obtained": 2.59,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 RandomForest training accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 99.97,
+   "obtained": 99.97,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 LightGBM test accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 46.76,
+   "obtained": 46.76,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 LightGBM SD",
+   "file": "04_family_ladder.json",
+   "expected": 2.33,
+   "obtained": 2.33,
+   "status": "MATCH"
+  },
+  {
+   "item": "Fig 4.3 LightGBM training accuracy %",
+   "file": "04_family_ladder.json",
+   "expected": 92.56,
+   "obtained": 92.56,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Ako snapshot precision %",
+   "file": "04_family_metrics.json",
+   "expected": 39.4,
+   "obtained": 39.4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Ako snapshot recall %",
+   "file": "04_family_metrics.json",
+   "expected": 41.2,
+   "obtained": 41.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Ako snapshot F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 40.3,
+   "obtained": 40.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Ako sequence precision %",
+   "file": "04_family_metrics.json",
+   "expected": 45.5,
+   "obtained": 45.5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Ako sequence recall %",
+   "file": "04_family_metrics.json",
+   "expected": 48.5,
+   "obtained": 48.5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Ako sequence F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 47.0,
+   "obtained": 47.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Conti snapshot precision %",
+   "file": "04_family_metrics.json",
+   "expected": 45.7,
+   "obtained": 45.7,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Conti snapshot recall %",
+   "file": "04_family_metrics.json",
+   "expected": 48.6,
+   "obtained": 48.6,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Conti snapshot F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 47.1,
+   "obtained": 47.1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Conti sequence precision %",
+   "file": "04_family_metrics.json",
+   "expected": 48.1,
+   "obtained": 48.1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Conti sequence recall %",
+   "file": "04_family_metrics.json",
+   "expected": 49.5,
+   "obtained": 49.5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Conti sequence F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 48.8,
+   "obtained": 48.8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Maze snapshot precision %",
+   "file": "04_family_metrics.json",
+   "expected": 49.8,
+   "obtained": 49.8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Maze snapshot recall %",
+   "file": "04_family_metrics.json",
+   "expected": 45.3,
+   "obtained": 45.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Maze snapshot F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 47.4,
+   "obtained": 47.4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Maze sequence precision %",
+   "file": "04_family_metrics.json",
+   "expected": 51.8,
+   "obtained": 51.8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Maze sequence recall %",
+   "file": "04_family_metrics.json",
+   "expected": 48.3,
+   "obtained": 48.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Maze sequence F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 50.0,
+   "obtained": 50.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Pysa snapshot precision %",
+   "file": "04_family_metrics.json",
+   "expected": 44.5,
+   "obtained": 44.5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Pysa snapshot recall %",
+   "file": "04_family_metrics.json",
+   "expected": 37.1,
+   "obtained": 37.1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Pysa snapshot F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 40.4,
+   "obtained": 40.4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Pysa sequence precision %",
+   "file": "04_family_metrics.json",
+   "expected": 55.1,
+   "obtained": 55.1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Pysa sequence recall %",
+   "file": "04_family_metrics.json",
+   "expected": 44.8,
+   "obtained": 44.8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Pysa sequence F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 49.4,
+   "obtained": 49.4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Shade snapshot precision %",
+   "file": "04_family_metrics.json",
+   "expected": 53.2,
+   "obtained": 53.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Shade snapshot recall %",
+   "file": "04_family_metrics.json",
+   "expected": 59.4,
+   "obtained": 59.4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Shade snapshot F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 56.2,
+   "obtained": 56.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Shade sequence precision %",
+   "file": "04_family_metrics.json",
+   "expected": 56.6,
+   "obtained": 56.6,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Shade sequence recall %",
+   "file": "04_family_metrics.json",
+   "expected": 63.8,
+   "obtained": 63.8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 Shade sequence F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 60.0,
+   "obtained": 60.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 snapshot accuracy %",
+   "file": "04_family_metrics.json",
+   "expected": 46.76,
+   "obtained": 46.76,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 snapshot CI low",
+   "file": "04_family_metrics.json",
+   "expected": 44.37,
+   "obtained": 44.37,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 snapshot CI high",
+   "file": "04_family_metrics.json",
+   "expected": 49.08,
+   "obtained": 49.08,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 snapshot balanced accuracy %",
+   "file": "04_family_metrics.json",
+   "expected": 46.32,
+   "obtained": 46.32,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 snapshot macro-F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 46.29,
+   "obtained": 46.29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 sequence accuracy %",
+   "file": "04_family_metrics.json",
+   "expected": 51.45,
+   "obtained": 51.45,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 sequence CI low",
+   "file": "04_family_metrics.json",
+   "expected": 48.35,
+   "obtained": 48.35,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 sequence CI high",
+   "file": "04_family_metrics.json",
+   "expected": 54.55,
+   "obtained": 54.55,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 sequence balanced accuracy %",
+   "file": "04_family_metrics.json",
+   "expected": 50.97,
+   "obtained": 50.97,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.8 sequence macro-F1 %",
+   "file": "04_family_metrics.json",
+   "expected": 51.03,
+   "obtained": 51.03,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.3 sequence LightGBM %",
+   "file": "04_family_sequence.json",
+   "expected": 51.45,
+   "obtained": 51.45,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.3 sequence random forest %",
+   "file": "04_family_sequence.json",
+   "expected": 49.45,
+   "obtained": 49.45,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.3 sequence snapshots 1-3 LightGBM %",
+   "file": "04_family_sequence.json",
+   "expected": 47.89,
+   "obtained": 47.89,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.3 sequence snapshots 1-3 programs",
+   "file": "04_family_sequence.json",
+   "expected": 973,
+   "obtained": 973,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.3 majority vote %",
+   "file": "04_family_sequence.json",
+   "expected": 50.55,
+   "obtained": 50.55,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 learning curve 0.2",
+   "file": "04_family_bound.json",
+   "expected": 39.42,
+   "obtained": 39.42,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 learning curve 0.4",
+   "file": "04_family_bound.json",
+   "expected": 42.53,
+   "obtained": 42.53,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 learning curve 0.6",
+   "file": "04_family_bound.json",
+   "expected": 45.85,
+   "obtained": 45.85,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 learning curve 0.8",
+   "file": "04_family_bound.json",
+   "expected": 49.95,
+   "obtained": 49.95,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 learning curve 1.0",
+   "file": "04_family_bound.json",
+   "expected": 51.76,
+   "obtained": 51.76,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 shuffled-label control %",
+   "file": "04_family_bound.json",
+   "expected": 21.66,
+   "obtained": 21.66,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 grouped 1-NN error %",
+   "file": "04_family_bound.json",
+   "expected": 61.29,
+   "obtained": 61.29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 Cover-Hart Bayes error bound %",
+   "file": "04_family_bound.json",
+   "expected": 41.3,
+   "obtained": 41.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack full fold 0",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.4686,
+   "obtained": 0.4686,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack full fold 1",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.4397,
+   "obtained": 0.4397,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack full fold 2",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.3858,
+   "obtained": 0.3858,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack full fold 3",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.4287,
+   "obtained": 0.4287,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack full fold 4",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.4404,
+   "obtained": 0.4404,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack full mean %",
+   "file": "04_family_tuned_stack.json",
+   "expected": 43.26,
+   "obtained": 43.26,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack full SD",
+   "file": "04_family_tuned_stack.json",
+   "expected": 2.69,
+   "obtained": 2.69,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack early fold 0",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.4286,
+   "obtained": 0.4286,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack early fold 1",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.3986,
+   "obtained": 0.3986,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack early fold 2",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.5009,
+   "obtained": 0.5009,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack early fold 3",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.4106,
+   "obtained": 0.4106,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack early fold 4",
+   "file": "04_family_tuned_stack.json",
+   "expected": 0.4293,
+   "obtained": 0.4293,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack early mean %",
+   "file": "04_family_tuned_stack.json",
+   "expected": 43.36,
+   "obtained": 43.36,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 tuned stack early SD",
+   "file": "04_family_tuned_stack.json",
+   "expected": 3.56,
+   "obtained": 3.56,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 early window snapshots",
+   "file": "04_family_tuned_stack.json",
+   "expected": 2936,
+   "obtained": 2936,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 early window programs",
+   "file": "04_family_tuned_stack.json",
+   "expected": 973,
+   "obtained": 973,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 1 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 45.57,
+   "obtained": 45.57,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 2 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 44.28,
+   "obtained": 44.28,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 3 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 42.38,
+   "obtained": 42.38,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 4 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 42.7,
+   "obtained": 42.7,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 5 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 44.82,
+   "obtained": 44.82,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 6 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 41.99,
+   "obtained": 41.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 7 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 42.71,
+   "obtained": 42.71,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 8 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 43.55,
+   "obtained": 43.55,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 9 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 48.82,
+   "obtained": 48.82,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 XGBoost at snapshot 10 % [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 43.7,
+   "obtained": 43.7,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.2 snapshots at index 1 [R]",
+   "file": "04_family_per_snapshot.json",
+   "expected": 981,
+   "obtained": 981,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 separability, families [R]",
+   "file": "04_family_checks.json",
+   "expected": 0.274,
+   "obtained": 0.274,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 separability, ransomware vs benign [R]",
+   "file": "04_family_checks.json",
+   "expected": 1.575,
+   "obtained": 1.575,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 all 52 accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 46.76,
+   "obtained": 46.76,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 all 52 balanced accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 46.32,
+   "obtained": 46.32,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 svcscan only (6) accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 25.31,
+   "obtained": 25.31,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 svcscan only (6) balanced accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 24.46,
+   "obtained": 24.46,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 without svcscan (46) accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 46.86,
+   "obtained": 46.86,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 without svcscan (46) balanced accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 46.41,
+   "obtained": 46.41,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 only the 19 class-separating features accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 46.29,
+   "obtained": 46.29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 only the 19 class-separating features balanced accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 45.78,
+   "obtained": 45.78,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 without the 19 class-separating features accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 42.52,
+   "obtained": 42.52,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.19 without the 19 class-separating features balanced accuracy %",
+   "file": "04_family_confound.json",
+   "expected": 42.17,
+   "obtained": 42.17,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.nservices in-sample %",
+   "file": "05_validity_e3.json",
+   "expected": 99.683,
+   "obtained": 99.683,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.nservices held-out %",
+   "file": "05_validity_e3.json",
+   "expected": 99.683,
+   "obtained": 99.683,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.nservices fold SD",
+   "file": "05_validity_e3.json",
+   "expected": 0.117,
+   "obtained": 0.117,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.nservices threshold",
+   "file": "05_validity_e3.json",
+   "expected": 389.0,
+   "obtained": 389.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.nservices benign median",
+   "file": "05_validity_e3.json",
+   "expected": 395.0,
+   "obtained": 395.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.nservices ransomware median",
+   "file": "05_validity_e3.json",
+   "expected": 389.0,
+   "obtained": 389.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 dlllist.avg_dlls_per_proc in-sample %",
+   "file": "05_validity_e3.json",
+   "expected": 99.675,
+   "obtained": 99.675,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 dlllist.avg_dlls_per_proc held-out %",
+   "file": "05_validity_e3.json",
+   "expected": 99.675,
+   "obtained": 99.675,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 dlllist.avg_dlls_per_proc fold SD",
+   "file": "05_validity_e3.json",
+   "expected": 0.205,
+   "obtained": 0.205,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 dlllist.avg_dlls_per_proc threshold",
+   "file": "05_validity_e3.json",
+   "expected": 40.74,
+   "obtained": 40.74,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 dlllist.avg_dlls_per_proc benign median",
+   "file": "05_validity_e3.json",
+   "expected": 49.61,
+   "obtained": 49.61,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 dlllist.avg_dlls_per_proc ransomware median",
+   "file": "05_validity_e3.json",
+   "expected": 38.69,
+   "obtained": 38.69,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.shared_process_services in-sample %",
+   "file": "05_validity_e3.json",
+   "expected": 99.626,
+   "obtained": 99.626,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.shared_process_services held-out %",
+   "file": "05_validity_e3.json",
+   "expected": 99.626,
+   "obtained": 99.626,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.shared_process_services fold SD",
+   "file": "05_validity_e3.json",
+   "expected": 0.074,
+   "obtained": 0.074,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.shared_process_services threshold",
+   "file": "05_validity_e3.json",
+   "expected": 116.0,
+   "obtained": 116.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.shared_process_services benign median",
+   "file": "05_validity_e3.json",
+   "expected": 118.0,
+   "obtained": 118.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.shared_process_services ransomware median",
+   "file": "05_validity_e3.json",
+   "expected": 116.0,
+   "obtained": 116.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.kernel_drivers in-sample %",
+   "file": "05_validity_e3.json",
+   "expected": 99.542,
+   "obtained": 99.542,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.kernel_drivers held-out %",
+   "file": "05_validity_e3.json",
+   "expected": 99.542,
+   "obtained": 99.542,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.kernel_drivers fold SD",
+   "file": "05_validity_e3.json",
+   "expected": 0.081,
+   "obtained": 0.081,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.kernel_drivers threshold",
+   "file": "05_validity_e3.json",
+   "expected": 221.0,
+   "obtained": 221.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.kernel_drivers benign median",
+   "file": "05_validity_e3.json",
+   "expected": 222.0,
+   "obtained": 222.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 svcscan.kernel_drivers ransomware median",
+   "file": "05_validity_e3.json",
+   "expected": 221.0,
+   "obtained": 221.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 pslist.avg_handlers in-sample %",
+   "file": "05_validity_e3.json",
+   "expected": 99.447,
+   "obtained": 99.447,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 pslist.avg_handlers held-out %",
+   "file": "05_validity_e3.json",
+   "expected": 99.43,
+   "obtained": 99.43,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 pslist.avg_handlers fold SD",
+   "file": "05_validity_e3.json",
+   "expected": 0.372,
+   "obtained": 0.372,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 pslist.avg_handlers threshold",
+   "file": "05_validity_e3.json",
+   "expected": 225.2,
+   "obtained": 225.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 pslist.avg_handlers benign median",
+   "file": "05_validity_e3.json",
+   "expected": 289.65,
+   "obtained": 289.65,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 pslist.avg_handlers ransomware median",
+   "file": "05_validity_e3.json",
+   "expected": 208.44,
+   "obtained": 208.44,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 handles.avg_handles_per_proc in-sample %",
+   "file": "05_validity_e3.json",
+   "expected": 99.417,
+   "obtained": 99.417,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 handles.avg_handles_per_proc held-out %",
+   "file": "05_validity_e3.json",
+   "expected": 99.412,
+   "obtained": 99.412,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 handles.avg_handles_per_proc fold SD",
+   "file": "05_validity_e3.json",
+   "expected": 0.363,
+   "obtained": 0.363,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 handles.avg_handles_per_proc threshold",
+   "file": "05_validity_e3.json",
+   "expected": 225.6,
+   "obtained": 225.6,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 handles.avg_handles_per_proc benign median",
+   "file": "05_validity_e3.json",
+   "expected": 291.26,
+   "obtained": 291.26,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.15 handles.avg_handles_per_proc ransomware median",
+   "file": "05_validity_e3.json",
+   "expected": 209.26,
+   "obtained": 209.26,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.1 held-out rules >= 99%",
+   "file": "05_validity_e3.json",
+   "expected": 6,
+   "obtained": 6,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.1 held-out rules >= 95%",
+   "file": "05_validity_e3.json",
+   "expected": 19,
+   "obtained": 19,
+   "status": "MATCH"
+  },
+  {
+   "item": "E3 nested single rule accuracy %",
+   "file": "05_validity_e3.json",
+   "expected": 99.637,
+   "obtained": 99.637,
+   "status": "MATCH"
+  },
+  {
+   "item": "E3 nested single rule TP",
+   "file": "05_validity_e3.json",
+   "expected": 9737,
+   "obtained": 9737,
+   "status": "MATCH"
+  },
+  {
+   "item": "E3 nested single rule FN",
+   "file": "05_validity_e3.json",
+   "expected": 54,
+   "obtained": 54,
+   "status": "MATCH"
+  },
+  {
+   "item": "E3 nested single rule FP",
+   "file": "05_validity_e3.json",
+   "expected": 88,
+   "obtained": 88,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 0 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 52,
+   "obtained": 52,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 0 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 99.957,
+   "obtained": 99.957,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 0 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 0 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 99.847,
+   "obtained": 99.847,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 0 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 0.007,
+   "obtained": 0.007,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 19 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 33,
+   "obtained": 33,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 19 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 99.967,
+   "obtained": 99.967,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 19 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 99.951,
+   "obtained": 99.951,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 19 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 99.918,
+   "obtained": 99.918,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 19 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 0.017,
+   "obtained": 0.017,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 23 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 29,
+   "obtained": 29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 23 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 99.959,
+   "obtained": 99.959,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 23 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 99.949,
+   "obtained": 99.949,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 23 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 99.929,
+   "obtained": 99.929,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 23 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 0.031,
+   "obtained": 0.031,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 27 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 25,
+   "obtained": 25,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 27 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 99.923,
+   "obtained": 99.923,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 27 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 99.888,
+   "obtained": 99.888,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 27 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 99.816,
+   "obtained": 99.816,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 27 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 0.041,
+   "obtained": 0.041,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 29 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 23,
+   "obtained": 23,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 29 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 99.713,
+   "obtained": 99.713,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 29 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 99.513,
+   "obtained": 99.513,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 29 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 99.111,
+   "obtained": 99.111,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 29 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 0.085,
+   "obtained": 0.085,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 31 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 21,
+   "obtained": 21,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 31 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 97.713,
+   "obtained": 97.713,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 31 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 96.138,
+   "obtained": 96.138,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 31 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 92.983,
+   "obtained": 92.983,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 31 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 0.707,
+   "obtained": 0.707,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 33 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 19,
+   "obtained": 19,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 33 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 95.354,
+   "obtained": 95.354,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 33 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 92.426,
+   "obtained": 92.426,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 33 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 86.559,
+   "obtained": 86.559,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 33 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 1.707,
+   "obtained": 1.707,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 40 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 12,
+   "obtained": 12,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 40 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 93.934,
+   "obtained": 93.934,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 40 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 90.34,
+   "obtained": 90.34,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 40 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 83.138,
+   "obtained": 83.138,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 40 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 2.458,
+   "obtained": 2.458,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 41 removed: kept",
+   "file": "05_validity_e1.json",
+   "expected": 11,
+   "obtained": 11,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 41 removed: accuracy %",
+   "file": "05_validity_e1.json",
+   "expected": 86.229,
+   "obtained": 86.229,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 41 removed: balanced %",
+   "file": "05_validity_e1.json",
+   "expected": 75.499,
+   "obtained": 75.499,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 41 removed: recall %",
+   "file": "05_validity_e1.json",
+   "expected": 53.999,
+   "obtained": 53.999,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.17 41 removed: FPR %",
+   "file": "05_validity_e1.json",
+   "expected": 3.0,
+   "obtained": 3.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "E1 remaining features with |rho| >= 0.8",
+   "file": "05_validity_e1.json",
+   "expected": 5,
+   "obtained": 5,
+   "status": "MATCH"
+  },
+  {
+   "item": "E1 remaining features with |rho| >= 0.6",
+   "file": "05_validity_e1.json",
+   "expected": 14,
+   "obtained": 14,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 benign test records with identical training vector",
+   "file": "05_validity_e2.json",
+   "expected": 83,
+   "obtained": 83,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 median benign nearest-neighbour distance",
+   "file": "05_validity_e2.json",
+   "expected": 0.008,
+   "obtained": 0.008,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 median consecutive-snapshot distance",
+   "file": "05_validity_e2.json",
+   "expected": 1.278,
+   "obtained": 1.278,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 benign test with training neighbour within 0.1 (n)",
+   "file": "05_validity_e2.json",
+   "expected": 24104,
+   "obtained": 24104,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 within 0.1 %",
+   "file": "05_validity_e2.json",
+   "expected": 82.3,
+   "obtained": 82.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 within 0.5 (n)",
+   "file": "05_validity_e2.json",
+   "expected": 28266,
+   "obtained": 28266,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 within 0.5 %",
+   "file": "05_validity_e2.json",
+   "expected": 96.5,
+   "obtained": 96.5,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 isolated benign records (> 0.5 units) [R]",
+   "file": "05_validity_e2.json",
+   "expected": 1032,
+   "obtained": 1032,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 Stack FP among isolated records [R]",
+   "file": "05_validity_e2.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 FPR among isolated records % [R]",
+   "file": "05_validity_e2.json",
+   "expected": 0.19,
+   "obtained": 0.19,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 exact CI low [R]",
+   "file": "05_validity_e2.json",
+   "expected": 0.02,
+   "obtained": 0.02,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.9.4 exact CI high [R]",
+   "file": "05_validity_e2.json",
+   "expected": 0.7,
+   "obtained": 0.7,
+   "status": "MATCH"
+  },
+  {
+   "item": "E2 isolated benign records (> 1.0 units) [R]",
+   "file": "05_validity_e2.json",
+   "expected": 132,
+   "obtained": 132,
+   "status": "MATCH"
+  },
+  {
+   "item": "E2 Stack FP among records > 1.0 units [R]",
+   "file": "05_validity_e2.json",
+   "expected": 1,
+   "obtained": 1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=5 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 45.34,
+   "obtained": 45.34,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=5 SD",
+   "file": "05_validity_e4.json",
+   "expected": 2.45,
+   "obtained": 2.45,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=5 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 99.91,
+   "obtained": 99.91,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=5 SD",
+   "file": "05_validity_e4.json",
+   "expected": 0.14,
+   "obtained": 0.14,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=10 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 46.56,
+   "obtained": 46.56,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=10 SD",
+   "file": "05_validity_e4.json",
+   "expected": 2.06,
+   "obtained": 2.06,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=10 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 99.91,
+   "obtained": 99.91,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=10 SD",
+   "file": "05_validity_e4.json",
+   "expected": 0.14,
+   "obtained": 0.14,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=15 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 46.7,
+   "obtained": 46.7,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=15 SD",
+   "file": "05_validity_e4.json",
+   "expected": 2.75,
+   "obtained": 2.75,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=15 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=15 SD",
+   "file": "05_validity_e4.json",
+   "expected": 0.15,
+   "obtained": 0.15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=20 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 46.86,
+   "obtained": 46.86,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=20 SD",
+   "file": "05_validity_e4.json",
+   "expected": 2.34,
+   "obtained": 2.34,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=20 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=20 SD",
+   "file": "05_validity_e4.json",
+   "expected": 0.15,
+   "obtained": 0.15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=25 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 46.41,
+   "obtained": 46.41,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=25 SD",
+   "file": "05_validity_e4.json",
+   "expected": 2.28,
+   "obtained": 2.28,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=25 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=25 SD",
+   "file": "05_validity_e4.json",
+   "expected": 0.15,
+   "obtained": 0.15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=30 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 46.52,
+   "obtained": 46.52,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=30 SD",
+   "file": "05_validity_e4.json",
+   "expected": 2.39,
+   "obtained": 2.39,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=30 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=30 SD",
+   "file": "05_validity_e4.json",
+   "expected": 0.15,
+   "obtained": 0.15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=52 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 45.76,
+   "obtained": 45.76,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family k=52 SD",
+   "file": "05_validity_e4.json",
+   "expected": 2.31,
+   "obtained": 2.31,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=52 mean %",
+   "file": "05_validity_e4.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary k=52 SD",
+   "file": "05_validity_e4.json",
+   "expected": 0.15,
+   "obtained": 0.15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family nested mean %",
+   "file": "05_validity_e4.json",
+   "expected": 46.78,
+   "obtained": 46.78,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family nested SD",
+   "file": "05_validity_e4.json",
+   "expected": 2.19,
+   "obtained": 2.19,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 family nested k per fold",
+   "file": "05_validity_e4.json",
+   "expected": [
+    15,
+    20,
+    20,
+    10,
+    15
+   ],
+   "obtained": [
+    15,
+    20,
+    20,
+    10,
+    15
+   ],
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary nested mean %",
+   "file": "05_validity_e4.json",
+   "expected": 99.91,
+   "obtained": 99.91,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary nested SD",
+   "file": "05_validity_e4.json",
+   "expected": 0.14,
+   "obtained": 0.14,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.3 binary nested k per fold",
+   "file": "05_validity_e4.json",
+   "expected": [
+    10,
+    10,
+    20,
+    30,
+    5
+   ],
+   "obtained": [
+    10,
+    10,
+    20,
+    30,
+    5
+   ],
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 RF right / Stack wrong",
+   "file": "05_validity_s1.json",
+   "expected": 4,
+   "obtained": 4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Stack right / RF wrong",
+   "file": "05_validity_s1.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 McNemar p RF vs Stack",
+   "file": "05_validity_s1.json",
+   "expected": 0.125,
+   "obtained": 0.125,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 accuracy diff RF - Stack (pp)",
+   "file": "05_validity_s1.json",
+   "expected": 0.01,
+   "obtained": 0.01,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 diff RF - Stack CI low",
+   "file": "05_validity_s1.json",
+   "expected": 0.0,
+   "obtained": 0.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 diff RF - Stack CI high",
+   "file": "05_validity_s1.json",
+   "expected": 0.026,
+   "obtained": 0.026,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Stack right / XGB wrong",
+   "file": "05_validity_s1.json",
+   "expected": 12,
+   "obtained": 12,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 XGB right / Stack wrong",
+   "file": "05_validity_s1.json",
+   "expected": 2,
+   "obtained": 2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 McNemar p Stack vs XGB",
+   "file": "05_validity_s1.json",
+   "expected": 0.013,
+   "obtained": 0.013,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 accuracy diff XGB - Stack (pp)",
+   "file": "05_validity_s1.json",
+   "expected": -0.026,
+   "obtained": -0.026,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 diff XGB - Stack CI low",
+   "file": "05_validity_s1.json",
+   "expected": -0.068,
+   "obtained": -0.068,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 diff XGB - Stack CI high",
+   "file": "05_validity_s1.json",
+   "expected": 0.005,
+   "obtained": 0.005,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier x1e-4 Stack",
+   "file": "05_validity_s1.json",
+   "expected": 1.49,
+   "obtained": 1.49,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 ECE x1e-4 Stack",
+   "file": "05_validity_s1.json",
+   "expected": 2.29,
+   "obtained": 2.29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 predictions in (0.05, 0.95) Stack",
+   "file": "05_validity_s1.json",
+   "expected": 16,
+   "obtained": 16,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier x1e-4 RF",
+   "file": "05_validity_s1.json",
+   "expected": 1.78,
+   "obtained": 1.78,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 ECE x1e-4 RF",
+   "file": "05_validity_s1.json",
+   "expected": 5.58,
+   "obtained": 5.58,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 predictions in (0.05, 0.95) RF",
+   "file": "05_validity_s1.json",
+   "expected": 118,
+   "obtained": 118,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier x1e-4 XGB",
+   "file": "05_validity_s1.json",
+   "expected": 3.52,
+   "obtained": 3.52,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 ECE x1e-4 XGB",
+   "file": "05_validity_s1.json",
+   "expected": 3.11,
+   "obtained": 3.11,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 predictions in (0.05, 0.95) XGB",
+   "file": "05_validity_s1.json",
+   "expected": 20,
+   "obtained": 20,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier diff RF - Stack x1e-4",
+   "file": "05_validity_s1.json",
+   "expected": 0.29,
+   "obtained": 0.29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier diff RF CI low [R]",
+   "file": "05_validity_s1.json",
+   "expected": -0.55,
+   "obtained": -0.55,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier diff RF CI high [R]",
+   "file": "05_validity_s1.json",
+   "expected": 1.08,
+   "obtained": 1.08,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier diff XGB - Stack x1e-4",
+   "file": "05_validity_s1.json",
+   "expected": 2.03,
+   "obtained": 2.03,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier diff XGB CI low [R]",
+   "file": "05_validity_s1.json",
+   "expected": -0.45,
+   "obtained": -0.45,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 Brier diff XGB CI high [R]",
+   "file": "05_validity_s1.json",
+   "expected": 5.47,
+   "obtained": 5.47,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.3 SHAP-20 right / MI-20 wrong",
+   "file": "05_validity_s1.json",
+   "expected": 8,
+   "obtained": 8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.3 MI-20 right / SHAP-20 wrong",
+   "file": "05_validity_s1.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.3 programs behind the 8 snapshots",
+   "file": "05_validity_s1.json",
+   "expected": 5,
+   "obtained": 5,
+   "status": "MATCH"
+  },
+  {
+   "item": "S1 McNemar p SHAP-20 vs MI-20 [R]",
+   "file": "05_validity_s1.json",
+   "expected": 0.0078,
+   "obtained": 0.0078,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM five seeds mean %",
+   "file": "05_validity_s5.json",
+   "expected": 46.78,
+   "obtained": 46.78,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM five seeds SD",
+   "file": "05_validity_s5.json",
+   "expected": 0.3,
+   "obtained": 0.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM five seeds min %",
+   "file": "05_validity_s5.json",
+   "expected": 46.3,
+   "obtained": 46.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM five seeds max %",
+   "file": "05_validity_s5.json",
+   "expected": 47.21,
+   "obtained": 47.21,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.6.1 max SD of per-family recall over seeds",
+   "file": "05_validity_s5.json",
+   "expected": 1.2,
+   "obtained": 1.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM 15 leaves train %",
+   "file": "05_validity_s5.json",
+   "expected": 72.56,
+   "obtained": 72.56,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM 15 leaves test %",
+   "file": "05_validity_s5.json",
+   "expected": 47.11,
+   "obtained": 47.11,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM 7 leaves train %",
+   "file": "05_validity_s5.json",
+   "expected": 57.94,
+   "obtained": 57.94,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM 7 leaves test %",
+   "file": "05_validity_s5.json",
+   "expected": 44.76,
+   "obtained": 44.76,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM 4 leaves train %",
+   "file": "05_validity_s5.json",
+   "expected": 50.92,
+   "obtained": 50.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 LightGBM 4 leaves test %",
+   "file": "05_validity_s5.json",
+   "expected": 42.63,
+   "obtained": 42.63,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 untuned stack 20 features %",
+   "file": "05_validity_s6.json",
+   "expected": 43.74,
+   "obtained": 43.74,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 untuned stack 20 features SD",
+   "file": "05_validity_s6.json",
+   "expected": 2.19,
+   "obtained": 2.19,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 untuned stack 52 features %",
+   "file": "05_validity_s6.json",
+   "expected": 42.95,
+   "obtained": 42.95,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.10 untuned stack 52 features SD",
+   "file": "05_validity_s6.json",
+   "expected": 1.46,
+   "obtained": 1.46,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 earliest programs",
+   "file": "05_validity_s7.json",
+   "expected": 997,
+   "obtained": 997,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 earliest accuracy %",
+   "file": "05_validity_s7.json",
+   "expected": 47.14,
+   "obtained": 47.14,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 earliest CI low",
+   "file": "05_validity_s7.json",
+   "expected": 44.06,
+   "obtained": 44.06,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 earliest CI high",
+   "file": "05_validity_s7.json",
+   "expected": 50.25,
+   "obtained": 50.25,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 vote programs",
+   "file": "05_validity_s7.json",
+   "expected": 997,
+   "obtained": 997,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 vote accuracy %",
+   "file": "05_validity_s7.json",
+   "expected": 50.15,
+   "obtained": 50.15,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 vote CI low",
+   "file": "05_validity_s7.json",
+   "expected": 47.05,
+   "obtained": 47.05,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 vote CI high",
+   "file": "05_validity_s7.json",
+   "expected": 53.25,
+   "obtained": 53.25,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 meanprob programs",
+   "file": "05_validity_s7.json",
+   "expected": 997,
+   "obtained": 997,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 meanprob accuracy %",
+   "file": "05_validity_s7.json",
+   "expected": 52.46,
+   "obtained": 52.46,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 meanprob CI low",
+   "file": "05_validity_s7.json",
+   "expected": 49.35,
+   "obtained": 49.35,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 meanprob CI high",
+   "file": "05_validity_s7.json",
+   "expected": 55.54,
+   "obtained": 55.54,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 seq_all programs",
+   "file": "05_validity_s7.json",
+   "expected": 997,
+   "obtained": 997,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 seq_all accuracy %",
+   "file": "05_validity_s7.json",
+   "expected": 53.36,
+   "obtained": 53.36,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 seq_all CI low",
+   "file": "05_validity_s7.json",
+   "expected": 50.26,
+   "obtained": 50.26,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 seq_all CI high",
+   "file": "05_validity_s7.json",
+   "expected": 56.44,
+   "obtained": 56.44,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 seq_1to3 programs",
+   "file": "05_validity_s7.json",
+   "expected": 973,
+   "obtained": 973,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 seq_1to3 accuracy %",
+   "file": "05_validity_s7.json",
+   "expected": 49.23,
+   "obtained": 49.23,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 seq_1to3 CI low",
+   "file": "05_validity_s7.json",
+   "expected": 46.1,
+   "obtained": 46.1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.9 seq_1to3 CI high",
+   "file": "05_validity_s7.json",
+   "expected": 52.37,
+   "obtained": 52.37,
+   "status": "MATCH"
+  },
+  {
+   "item": "S7 McNemar sequence vs earliest p",
+   "file": "05_validity_s7.json",
+   "expected": 0.0003,
+   "obtained": 0.0003,
+   "status": "MATCH"
+  },
+  {
+   "item": "S7 discordant: sequence right",
+   "file": "05_validity_s7.json",
+   "expected": 175,
+   "obtained": 175,
+   "status": "MATCH"
+  },
+  {
+   "item": "S7 discordant: earliest right",
+   "file": "05_validity_s7.json",
+   "expected": 113,
+   "obtained": 113,
+   "status": "MATCH"
+  },
+  {
+   "item": "S7 McNemar sequence vs vote p",
+   "file": "05_validity_s7.json",
+   "expected": 0.05,
+   "obtained": 0.05,
+   "status": "MATCH"
+  },
+  {
+   "item": "S7 programs with 10 snapshots",
+   "file": "05_validity_s7.json",
+   "expected": 902,
+   "obtained": 902,
+   "status": "MATCH"
+  },
+  {
+   "item": "S7 10-snapshot programs, sequence %",
+   "file": "05_validity_s7.json",
+   "expected": 52.22,
+   "obtained": 52.22,
+   "status": "MATCH"
+  },
+  {
+   "item": "S7 10-snapshot programs, earliest %",
+   "file": "05_validity_s7.json",
+   "expected": 46.45,
+   "obtained": 46.45,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 seed 42 standard CV %",
+   "file": "05_validity_s8.json",
+   "expected": 58.17,
+   "obtained": 58.17,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 seed 42 standard CV SD",
+   "file": "05_validity_s8.json",
+   "expected": 0.37,
+   "obtained": 0.37,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 seed 42 grouped CV %",
+   "file": "05_validity_s8.json",
+   "expected": 46.38,
+   "obtained": 46.38,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 seed 42 grouped CV SD",
+   "file": "05_validity_s8.json",
+   "expected": 2.4,
+   "obtained": 2.4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 seed 42 difference pp",
+   "file": "05_validity_s8.json",
+   "expected": 11.79,
+   "obtained": 11.79,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 five seeds standard CV min %",
+   "file": "05_validity_s8.json",
+   "expected": 57.58,
+   "obtained": 57.58,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 five seeds standard CV max %",
+   "file": "05_validity_s8.json",
+   "expected": 58.17,
+   "obtained": 58.17,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 five seeds grouped CV min %",
+   "file": "05_validity_s8.json",
+   "expected": 45.17,
+   "obtained": 45.17,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 five seeds grouped CV max %",
+   "file": "05_validity_s8.json",
+   "expected": 46.56,
+   "obtained": 46.56,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 difference mean pp",
+   "file": "05_validity_s8.json",
+   "expected": 11.84,
+   "obtained": 11.84,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 difference SD",
+   "file": "05_validity_s8.json",
+   "expected": 0.55,
+   "obtained": 0.55,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 difference min",
+   "file": "05_validity_s8.json",
+   "expected": 11.21,
+   "obtained": 11.21,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 difference max",
+   "file": "05_validity_s8.json",
+   "expected": 12.85,
+   "obtained": 12.85,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 records after removing duplicates",
+   "file": "05_validity_s8.json",
+   "expected": 9523,
+   "obtained": 9523,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 duplicates removed standard CV min [R]",
+   "file": "05_validity_s8.json",
+   "expected": 56.66,
+   "obtained": 56.66,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 duplicates removed standard CV max [R]",
+   "file": "05_validity_s8.json",
+   "expected": 57.33,
+   "obtained": 57.33,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 duplicates removed grouped CV min [R]",
+   "file": "05_validity_s8.json",
+   "expected": 46.44,
+   "obtained": 46.44,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 duplicates removed grouped CV max [R]",
+   "file": "05_validity_s8.json",
+   "expected": 46.66,
+   "obtained": 46.66,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 duplicates removed difference min [R]",
+   "file": "05_validity_s8.json",
+   "expected": 10.2,
+   "obtained": 10.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.2 duplicates removed difference max [R]",
+   "file": "05_validity_s8.json",
+   "expected": 10.9,
+   "obtained": 10.9,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 model size xgb_trees",
+   "file": "05_validity_s9.json",
+   "expected": 109,
+   "obtained": 109,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 model size xgb_nodes",
+   "file": "05_validity_s9.json",
+   "expected": 527,
+   "obtained": 527,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 model size mlp_params",
+   "file": "05_validity_s9.json",
+   "expected": 3521,
+   "obtained": 3521,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 model size rf_trees",
+   "file": "05_validity_s9.json",
+   "expected": 300,
+   "obtained": 300,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.6 model size rf_nodes",
+   "file": "05_validity_s9.json",
+   "expected": 8248,
+   "obtained": 8248,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0 LogReg(target) recall %",
+   "file": "06_adversarial.json",
+   "expected": 99.92,
+   "obtained": 99.92,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0 LogReg(target) SD",
+   "file": "06_adversarial.json",
+   "expected": 0.09,
+   "obtained": 0.09,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0 XGB recall %",
+   "file": "06_adversarial.json",
+   "expected": 99.85,
+   "obtained": 99.85,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0 XGB SD",
+   "file": "06_adversarial.json",
+   "expected": 0.28,
+   "obtained": 0.28,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0 RF recall %",
+   "file": "06_adversarial.json",
+   "expected": 99.99,
+   "obtained": 99.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0 RF SD",
+   "file": "06_adversarial.json",
+   "expected": 0.02,
+   "obtained": 0.02,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0 Stack recall %",
+   "file": "06_adversarial.json",
+   "expected": 99.95,
+   "obtained": 99.95,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0 Stack SD",
+   "file": "06_adversarial.json",
+   "expected": 0.06,
+   "obtained": 0.06,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 LogReg(target) recall %",
+   "file": "06_adversarial.json",
+   "expected": 99.73,
+   "obtained": 99.73,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 LogReg(target) SD",
+   "file": "06_adversarial.json",
+   "expected": 0.28,
+   "obtained": 0.28,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 XGB recall %",
+   "file": "06_adversarial.json",
+   "expected": 99.8,
+   "obtained": 99.8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 XGB SD",
+   "file": "06_adversarial.json",
+   "expected": 0.27,
+   "obtained": 0.27,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 RF recall %",
+   "file": "06_adversarial.json",
+   "expected": 99.96,
+   "obtained": 99.96,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 RF SD",
+   "file": "06_adversarial.json",
+   "expected": 0.04,
+   "obtained": 0.04,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 Stack recall %",
+   "file": "06_adversarial.json",
+   "expected": 99.9,
+   "obtained": 99.9,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 Stack SD",
+   "file": "06_adversarial.json",
+   "expected": 0.11,
+   "obtained": 0.11,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 LogReg(target) recall %",
+   "file": "06_adversarial.json",
+   "expected": 88.07,
+   "obtained": 88.07,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 LogReg(target) SD",
+   "file": "06_adversarial.json",
+   "expected": 1.69,
+   "obtained": 1.69,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 XGB recall %",
+   "file": "06_adversarial.json",
+   "expected": 64.61,
+   "obtained": 64.61,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 XGB SD",
+   "file": "06_adversarial.json",
+   "expected": 31.04,
+   "obtained": 31.04,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 RF recall %",
+   "file": "06_adversarial.json",
+   "expected": 76.84,
+   "obtained": 76.84,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 RF SD",
+   "file": "06_adversarial.json",
+   "expected": 34.06,
+   "obtained": 34.06,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 Stack recall %",
+   "file": "06_adversarial.json",
+   "expected": 80.1,
+   "obtained": 80.1,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 Stack SD",
+   "file": "06_adversarial.json",
+   "expected": 16.34,
+   "obtained": 16.34,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 LogReg(target) recall %",
+   "file": "06_adversarial.json",
+   "expected": 12.99,
+   "obtained": 12.99,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 LogReg(target) SD",
+   "file": "06_adversarial.json",
+   "expected": 3.3,
+   "obtained": 3.3,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 XGB recall %",
+   "file": "06_adversarial.json",
+   "expected": 6.98,
+   "obtained": 6.98,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 XGB SD",
+   "file": "06_adversarial.json",
+   "expected": 1.17,
+   "obtained": 1.17,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 RF recall %",
+   "file": "06_adversarial.json",
+   "expected": 12.56,
+   "obtained": 12.56,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 RF SD",
+   "file": "06_adversarial.json",
+   "expected": 10.16,
+   "obtained": 10.16,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 Stack recall %",
+   "file": "06_adversarial.json",
+   "expected": 21.71,
+   "obtained": 21.71,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 Stack SD",
+   "file": "06_adversarial.json",
+   "expected": 5.02,
+   "obtained": 5.02,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 LogReg(target) recall %",
+   "file": "06_adversarial.json",
+   "expected": 3.48,
+   "obtained": 3.48,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 LogReg(target) SD",
+   "file": "06_adversarial.json",
+   "expected": 0.81,
+   "obtained": 0.81,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 XGB recall %",
+   "file": "06_adversarial.json",
+   "expected": 2.58,
+   "obtained": 2.58,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 XGB SD",
+   "file": "06_adversarial.json",
+   "expected": 0.87,
+   "obtained": 0.87,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 RF recall %",
+   "file": "06_adversarial.json",
+   "expected": 5.79,
+   "obtained": 5.79,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 RF SD",
+   "file": "06_adversarial.json",
+   "expected": 1.58,
+   "obtained": 1.58,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 Stack recall %",
+   "file": "06_adversarial.json",
+   "expected": 9.08,
+   "obtained": 9.08,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 Stack SD",
+   "file": "06_adversarial.json",
+   "expected": 3.34,
+   "obtained": 3.34,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 LogReg(target) recall %",
+   "file": "06_adversarial.json",
+   "expected": 1.28,
+   "obtained": 1.28,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 LogReg(target) SD",
+   "file": "06_adversarial.json",
+   "expected": 0.75,
+   "obtained": 0.75,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 XGB recall %",
+   "file": "06_adversarial.json",
+   "expected": 1.71,
+   "obtained": 1.71,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 XGB SD",
+   "file": "06_adversarial.json",
+   "expected": 1.12,
+   "obtained": 1.12,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 RF recall %",
+   "file": "06_adversarial.json",
+   "expected": 1.83,
+   "obtained": 1.83,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 RF SD",
+   "file": "06_adversarial.json",
+   "expected": 1.18,
+   "obtained": 1.18,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 Stack recall %",
+   "file": "06_adversarial.json",
+   "expected": 1.48,
+   "obtained": 1.48,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 Stack SD",
+   "file": "06_adversarial.json",
+   "expected": 0.85,
+   "obtained": 0.85,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.1 features changed",
+   "file": "06_adversarial.json",
+   "expected": 14.2,
+   "obtained": 14.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.25 features changed",
+   "file": "06_adversarial.json",
+   "expected": 17.2,
+   "obtained": 17.2,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=0.5 features changed",
+   "file": "06_adversarial.json",
+   "expected": 18.9,
+   "obtained": 18.9,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=1.0 features changed",
+   "file": "06_adversarial.json",
+   "expected": 18.9,
+   "obtained": 18.9,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.13 eps=2.0 features changed",
+   "file": "06_adversarial.json",
+   "expected": 18.9,
+   "obtained": 18.9,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.8 FGSM and PGD recall identical",
+   "file": "06_adversarial.json",
+   "expected": true,
+   "obtained": true,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.1 largest FGSM-PGD difference",
+   "file": "06_adversarial.json",
+   "expected": 1.3e-05,
+   "obtained": 1.3e-05,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.1 median Linf after projection",
+   "file": "06_adversarial.json",
+   "expected": 0.109,
+   "obtained": 0.109,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.1 median L2 after projection",
+   "file": "06_adversarial.json",
+   "expected": 0.37,
+   "obtained": 0.37,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.1 values clipped %",
+   "file": "06_adversarial.json",
+   "expected": 7.0,
+   "obtained": 7.0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.25 largest FGSM-PGD difference",
+   "file": "06_adversarial.json",
+   "expected": 3.3e-07,
+   "obtained": 3.3e-07,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.25 median Linf after projection",
+   "file": "06_adversarial.json",
+   "expected": 0.371,
+   "obtained": 0.371,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.25 median L2 after projection",
+   "file": "06_adversarial.json",
+   "expected": 1.07,
+   "obtained": 1.07,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.25 values clipped %",
+   "file": "06_adversarial.json",
+   "expected": 7.4,
+   "obtained": 7.4,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.5 largest FGSM-PGD difference",
+   "file": "06_adversarial.json",
+   "expected": 4.8e-07,
+   "obtained": 4.8e-07,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.5 median Linf after projection",
+   "file": "06_adversarial.json",
+   "expected": 0.688,
+   "obtained": 0.688,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.5 median L2 after projection",
+   "file": "06_adversarial.json",
+   "expected": 2.18,
+   "obtained": 2.18,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=0.5 values clipped %",
+   "file": "06_adversarial.json",
+   "expected": 8.8,
+   "obtained": 8.8,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=1.0 largest FGSM-PGD difference",
+   "file": "06_adversarial.json",
+   "expected": 6.7e-07,
+   "obtained": 6.7e-07,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=1.0 median Linf after projection",
+   "file": "06_adversarial.json",
+   "expected": 1.292,
+   "obtained": 1.292,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=1.0 median L2 after projection",
+   "file": "06_adversarial.json",
+   "expected": 4.29,
+   "obtained": 4.29,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=1.0 values clipped %",
+   "file": "06_adversarial.json",
+   "expected": 12.7,
+   "obtained": 12.7,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=2.0 largest FGSM-PGD difference",
+   "file": "06_adversarial.json",
+   "expected": 8.6e-07,
+   "obtained": 8.6e-07,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=2.0 median Linf after projection",
+   "file": "06_adversarial.json",
+   "expected": 2.02,
+   "obtained": 2.02,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=2.0 median L2 after projection",
+   "file": "06_adversarial.json",
+   "expected": 7.91,
+   "obtained": 7.91,
+   "status": "MATCH"
+  },
+  {
+   "item": "Table 4.14 eps=2.0 values clipped %",
+   "file": "06_adversarial.json",
+   "expected": 32.8,
+   "obtained": 32.8,
+   "status": "MATCH"
+  },
+  {
+   "item": "S3 largest FGSM-PGD difference overall",
+   "file": "06_adversarial.json",
+   "expected": 6.1e-05,
+   "obtained": 6.1e-05,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint ransomware test snapshots per fold",
+   "file": "06_adversarial.json",
+   "expected": [
+    1959,
+    1958,
+    1958,
+    1958,
+    1958
+   ],
+   "obtained": [
+    1959,
+    1958,
+    1958,
+    1958,
+    1958
+   ],
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint integer features among the 20 per fold",
+   "file": "06_adversarial.json",
+   "expected": [
+    13,
+    13,
+    13,
+    12,
+    17
+   ],
+   "obtained": [
+    13,
+    13,
+    13,
+    12,
+    17
+   ],
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.7 ONNX vs Python max difference (20 features)",
+   "file": "07_onnx_20.json",
+   "expected": 1.068e-06,
+   "obtained": 1.068e-06,
+   "status": "MATCH"
+  },
+  {
+   "item": "Sec 4.7 ONNX label flips (20 features)",
+   "file": "07_onnx_20.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  },
+  {
+   "item": "Checkpoint deployed SHAP-20 feature order",
+   "file": "07_onnx_20.json",
+   "expected": [
+    "dlllist.avg_dlls_per_proc",
+    "svcscan.nservices",
+    "handles.avg_handles_per_proc",
+    "svcscan.process_services",
+    "svcscan.shared_process_services",
+    "handles.nevent",
+    "pslist.avg_threads",
+    "ldrmodules.not_in_load",
+    "handles.nmutant",
+    "handles.nthread",
+    "malfind.uniqueInjections",
+    "dlllist.ndlls",
+    "callbacks.ncallbacks",
+    "psxview.not_in_session_false_avg",
+    "handles.ndirectory",
+    "pslist.avg_handlers",
+    "ldrmodules.not_in_init",
+    "ldrmodules.not_in_load_avg",
+    "handles.nfile",
+    "psxview.not_in_ethread_pool_false_avg"
+   ],
+   "obtained": [
+    "dlllist.avg_dlls_per_proc",
+    "svcscan.nservices",
+    "handles.avg_handles_per_proc",
+    "svcscan.process_services",
+    "svcscan.shared_process_services",
+    "handles.nevent",
+    "pslist.avg_threads",
+    "ldrmodules.not_in_load",
+    "handles.nmutant",
+    "handles.nthread",
+    "malfind.uniqueInjections",
+    "dlllist.ndlls",
+    "callbacks.ncallbacks",
+    "psxview.not_in_session_false_avg",
+    "handles.ndirectory",
+    "pslist.avg_handlers",
+    "ldrmodules.not_in_init",
+    "ldrmodules.not_in_load_avg",
+    "handles.nfile",
+    "psxview.not_in_ethread_pool_false_avg"
+   ],
+   "status": "MATCH"
+  },
+  {
+   "item": "ONNX label flips (52 features)",
+   "file": "07_onnx_52.json",
+   "expected": 0,
+   "obtained": 0,
+   "status": "MATCH"
+  }
+ ]
+}

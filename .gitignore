@@ -1,0 +1,9 @@
+results/
+!reference_run/results/
+catboost_info/
+__pycache__/
+*.csv
+*.onnx
+bin/
+obj/
+.venv/

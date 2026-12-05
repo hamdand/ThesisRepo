@@ -1,0 +1,499 @@
+{
+ "variant": "base7",
+ "n_records": 39089,
+ "n_benign_groups": 29298,
+ "largest_benign_group": 1,
+ "models": {
+  "XGB": {
+   "acc": 99.95650950395252,
+   "acc_wilson": [
+    99.93035737141435,
+    99.97284368174891
+   ],
+   "acc_clusterboot": [
+    99.90867338713085,
+    99.99226311063856
+   ],
+   "bal": 99.91998583766826,
+   "bal_fold_sd": 0.14760921037856436,
+   "macro_f1": 99.94206106114399,
+   "recall": 99.84679807986927,
+   "recall_progboot": [
+    99.65497816581043,
+    99.98979597041837
+   ],
+   "fpr": 0.00682640453273261,
+   "fpr_wilson": [
+    0.0018720663066163306,
+    0.02488890989931295
+   ],
+   "auc": 0.9999943839558257,
+   "TP": 9776,
+   "FN": 15,
+   "FP": 2,
+   "TN": 29296,
+   "prog_full": 993,
+   "progs": 997
+  },
+  "Stack": {
+   "acc": 99.98209214868633,
+   "acc_wilson": [
+    99.96303630276444,
+    99.99132501210828
+   ],
+   "acc_clusterboot": [
+    99.96391740951313,
+    99.99742315858646
+   ],
+   "bal": 99.9710531443785,
+   "bal_fold_sd": 0.03554664302889166,
+   "macro_f1": 99.97615090579792,
+   "recall": 99.94893269328976,
+   "recall_progboot": [
+    99.87809492478061,
+    100.0
+   ],
+   "fpr": 0.00682640453273261,
+   "fpr_wilson": [
+    0.0018720663066163306,
+    0.02488890989931295
+   ],
+   "auc": 0.9998615580618893,
+   "TP": 9786,
+   "FN": 5,
+   "FP": 2,
+   "TN": 29296,
+   "prog_full": 994,
+   "progs": 997
+  },
+  "RF": {
+   "acc": 99.99232520657986,
+   "acc_wilson": [
+    99.97743557546347,
+    99.99738984409305
+   ],
+   "acc_clusterboot": [
+    99.98205937825827,
+    100.0
+   ],
+   "bal": 99.99148006706261,
+   "bal_fold_sd": 0.01076981955975582,
+   "macro_f1": 99.98978034976614,
+   "recall": 99.98978653865795,
+   "recall_progboot": [
+    99.96897533182451,
+    100.0
+   ],
+   "fpr": 0.00682640453273261,
+   "fpr_wilson": [
+    0.0018720663066163306,
+    0.02488890989931295
+   ],
+   "auc": 0.9999987223586655,
+   "TP": 9790,
+   "FN": 1,
+   "FP": 2,
+   "TN": 29296,
+   "prog_full": 996,
+   "progs": 997
+  },
+  "LightGBM": {
+   "acc": 99.95139297500576,
+   "acc_wilson": [
+    99.92409034977595,
+    99.96887865104542
+   ],
+   "acc_clusterboot": [
+    99.90259066473455,
+    99.98719590268887
+   ],
+   "bal": 99.91317250586407,
+   "bal_fold_sd": 0.14421014453657163,
+   "macro_f1": 99.93524471539621,
+   "recall": 99.83658461852723,
+   "recall_progboot": [
+    99.64180531496416,
+    99.97966032746872
+   ],
+   "fpr": 0.010239606799098914,
+   "fpr_wilson": [
+    0.003482450082563761,
+    0.03010403571739802
+   ],
+   "auc": 0.9999914173179657,
+   "TP": 9775,
+   "FN": 16,
+   "FP": 3,
+   "TN": 29295,
+   "prog_full": 992,
+   "progs": 997
+  },
+  "LogReg": {
+   "acc": 99.95395123947914,
+   "acc_wilson": [
+    99.9272162574015,
+    99.97086876959081
+   ],
+   "acc_clusterboot": [
+    99.92778911521324,
+    99.9770309577848
+   ],
+   "bal": 99.94208014329998,
+   "bal_fold_sd": 0.04548996776512957,
+   "macro_f1": 99.93868418318277,
+   "recall": 99.9182923092636,
+   "recall_progboot": [
+    99.825384917055,
+    99.9796998108271
+   ],
+   "fpr": 0.034132022663663046,
+   "fpr_wilson": [
+    0.018541484950986658,
+    0.06282356800720264
+   ],
+   "auc": 0.9998955715584811,
+   "TP": 9783,
+   "FN": 8,
+   "FP": 10,
+   "TN": 29288,
+   "prog_full": 992,
+   "progs": 997
+  },
+  "XGB_ALL52": {
+   "acc": 99.95650950395252,
+   "acc_wilson": [
+    99.93035737141435,
+    99.97284368174891
+   ],
+   "acc_clusterboot": [
+    99.90867338713085,
+    99.99226311063856
+   ],
+   "bal": 99.91998583766826,
+   "bal_fold_sd": 0.14760921037856436,
+   "macro_f1": 99.94206106114399,
+   "recall": 99.84679807986927,
+   "recall_progboot": [
+    99.65497816581043,
+    99.98979597041837
+   ],
+   "fpr": 0.00682640453273261,
+   "fpr_wilson": [
+    0.0018720663066163306,
+    0.02488890989931295
+   ],
+   "auc": 0.9999943769837037,
+   "TP": 9776,
+   "FN": 15,
+   "FP": 2,
+   "TN": 29296,
+   "prog_full": 993,
+   "progs": 997
+  },
+  "XGB_MI20": {
+   "acc": 99.93604338816546,
+   "acc_wilson": [
+    99.90559926975337,
+    99.95667357404231
+   ],
+   "acc_clusterboot": [
+    99.88346305165898,
+    99.97706936075254
+   ],
+   "bal": 99.87913199230007,
+   "bal_fold_sd": 0.21652697091695347,
+   "macro_f1": 99.91477246491272,
+   "recall": 99.76509038913288,
+   "recall_progboot": [
+    99.55027122327799,
+    99.92892715533951
+   ],
+   "fpr": 0.00682640453273261,
+   "fpr_wilson": [
+    0.0018720663066163306,
+    0.02488890989931295
+   ],
+   "auc": 0.9999894529226261,
+   "TP": 9768,
+   "FN": 23,
+   "FP": 2,
+   "TN": 29296,
+   "prog_full": 988,
+   "progs": 997
+  }
+ },
+ "stable_core": [
+  "svcscan.nservices",
+  "handles.avg_handles_per_proc",
+  "handles.nevent",
+  "svcscan.process_services",
+  "dlllist.avg_dlls_per_proc",
+  "ldrmodules.not_in_load",
+  "handles.nthread",
+  "pslist.avg_threads",
+  "handles.nmutant",
+  "callbacks.ncallbacks"
+ ],
+ "n_distinct_selected": 29,
+ "fold_params": [
+  {
+   "colsample_bytree": 0.8178354388302489,
+   "learning_rate": 0.25574126615509196,
+   "max_depth": 3.0,
+   "n_estimators": 109.0,
+   "subsample": 0.8944515616153591
+  },
+  {
+   "colsample_bytree": 0.9147911547905092,
+   "learning_rate": 0.24674452606308853,
+   "max_depth": 4.0,
+   "n_estimators": 122.0,
+   "subsample": 0.8554457646825666
+  },
+  {
+   "colsample_bytree": 0.7898964021023569,
+   "learning_rate": 0.102043364277774,
+   "max_depth": 3.0,
+   "n_estimators": 216.0,
+   "subsample": 0.8587426282831117
+  },
+  {
+   "colsample_bytree": 0.8652393707723726,
+   "learning_rate": 0.2211999121068883,
+   "max_depth": 3.0,
+   "n_estimators": 100.0,
+   "subsample": 0.8707933982304042
+  },
+  {
+   "colsample_bytree": 0.990108951704103,
+   "learning_rate": 0.17775270727744505,
+   "max_depth": 4.0,
+   "n_estimators": 204.0,
+   "subsample": 0.9144447981023094
+  }
+ ],
+ "fold_sel": [
+  [
+   "svcscan.shared_process_services",
+   "svcscan.nservices",
+   "handles.avg_handles_per_proc",
+   "handles.nevent",
+   "svcscan.process_services",
+   "dlllist.avg_dlls_per_proc",
+   "ldrmodules.not_in_load",
+   "handles.nthread",
+   "pslist.avg_handlers",
+   "pslist.avg_threads",
+   "ldrmodules.not_in_load_avg",
+   "handles.nfile",
+   "psxview.not_in_session_false_avg",
+   "handles.nmutant",
+   "handles.ntimer",
+   "handles.nsection",
+   "callbacks.ncallbacks",
+   "svcscan.nactive",
+   "malfind.uniqueInjections",
+   "handles.nkey"
+  ],
+  [
+   "dlllist.avg_dlls_per_proc",
+   "svcscan.nservices",
+   "svcscan.shared_process_services",
+   "handles.avg_handles_per_proc",
+   "svcscan.process_services",
+   "handles.nevent",
+   "ldrmodules.not_in_load",
+   "dlllist.ndlls",
+   "handles.nthread",
+   "pslist.avg_threads",
+   "psxview.not_in_session_false_avg",
+   "ldrmodules.not_in_load_avg",
+   "malfind.uniqueInjections",
+   "pslist.avg_handlers",
+   "handles.nmutant",
+   "handles.ndirectory",
+   "handles.nfile",
+   "ldrmodules.not_in_init",
+   "handles.nsemaphore",
+   "callbacks.ncallbacks"
+  ],
+  [
+   "svcscan.nservices",
+   "handles.avg_handles_per_proc",
+   "svcscan.shared_process_services",
+   "svcscan.process_services",
+   "dlllist.avg_dlls_per_proc",
+   "ldrmodules.not_in_load",
+   "handles.nthread",
+   "pslist.avg_threads",
+   "dlllist.ndlls",
+   "pslist.avg_handlers",
+   "handles.nevent",
+   "ldrmodules.not_in_load_avg",
+   "handles.ndirectory",
+   "handles.nmutant",
+   "psxview.not_in_session_false_avg",
+   "malfind.uniqueInjections",
+   "svcscan.nactive",
+   "callbacks.ncallbacks",
+   "handles.nfile",
+   "handles.nsection"
+  ],
+  [
+   "svcscan.shared_process_services",
+   "svcscan.nservices",
+   "handles.avg_handles_per_proc",
+   "svcscan.process_services",
+   "dlllist.avg_dlls_per_proc",
+   "handles.nevent",
+   "ldrmodules.not_in_load",
+   "pslist.avg_threads",
+   "dlllist.ndlls",
+   "handles.nthread",
+   "pslist.avg_handlers",
+   "handles.nmutant",
+   "handles.ndirectory",
+   "ldrmodules.not_in_init",
+   "handles.nfile",
+   "ldrmodules.not_in_load_avg",
+   "malfind.uniqueInjections",
+   "psxview.not_in_session_false_avg",
+   "psxview.not_in_ethread_pool_false_avg",
+   "callbacks.ncallbacks"
+  ],
+  [
+   "svcscan.nservices",
+   "dlllist.avg_dlls_per_proc",
+   "svcscan.process_services",
+   "handles.nevent",
+   "dlllist.ndlls",
+   "pslist.avg_threads",
+   "handles.nthread",
+   "handles.nsection",
+   "handles.ntimer",
+   "ldrmodules.not_in_load",
+   "ldrmodules.not_in_init",
+   "pslist.nppid",
+   "malfind.commitCharge",
+   "handles.ndirectory",
+   "psxview.not_in_deskthrd",
+   "handles.avg_handles_per_proc",
+   "handles.nmutant",
+   "callbacks.ncallbacks",
+   "svcscan.nactive",
+   "callbacks.ngeneric"
+  ]
+ ],
+ "fold_mi20": [
+  [
+   "svcscan.nservices",
+   "dlllist.avg_dlls_per_proc",
+   "svcscan.shared_process_services",
+   "pslist.avg_handlers",
+   "svcscan.kernel_drivers",
+   "handles.avg_handles_per_proc",
+   "handles.nmutant",
+   "handles.nsection",
+   "handles.nevent",
+   "handles.nkey",
+   "dlllist.ndlls",
+   "handles.nhandles",
+   "ldrmodules.not_in_mem",
+   "handles.ntimer",
+   "handles.nsemaphore",
+   "ldrmodules.not_in_load",
+   "handles.nfile",
+   "handles.nthread",
+   "pslist.avg_threads",
+   "ldrmodules.not_in_init"
+  ],
+  [
+   "svcscan.nservices",
+   "dlllist.avg_dlls_per_proc",
+   "pslist.avg_handlers",
+   "svcscan.shared_process_services",
+   "handles.avg_handles_per_proc",
+   "svcscan.kernel_drivers",
+   "handles.nsection",
+   "handles.nmutant",
+   "handles.nevent",
+   "handles.nkey",
+   "handles.nhandles",
+   "handles.nsemaphore",
+   "ldrmodules.not_in_mem",
+   "dlllist.ndlls",
+   "ldrmodules.not_in_load",
+   "handles.nthread",
+   "handles.ntimer",
+   "handles.nfile",
+   "ldrmodules.not_in_init",
+   "malfind.uniqueInjections"
+  ],
+  [
+   "svcscan.nservices",
+   "svcscan.shared_process_services",
+   "dlllist.avg_dlls_per_proc",
+   "svcscan.kernel_drivers",
+   "pslist.avg_handlers",
+   "handles.nmutant",
+   "handles.avg_handles_per_proc",
+   "handles.nsection",
+   "handles.nevent",
+   "handles.nkey",
+   "dlllist.ndlls",
+   "handles.nsemaphore",
+   "handles.nhandles",
+   "ldrmodules.not_in_load",
+   "ldrmodules.not_in_mem",
+   "handles.ntimer",
+   "handles.nthread",
+   "handles.nfile",
+   "pslist.avg_threads",
+   "ldrmodules.not_in_init"
+  ],
+  [
+   "svcscan.nservices",
+   "svcscan.shared_process_services",
+   "dlllist.avg_dlls_per_proc",
+   "svcscan.kernel_drivers",
+   "handles.avg_handles_per_proc",
+   "pslist.avg_handlers",
+   "handles.nmutant",
+   "handles.nevent",
+   "handles.nsection",
+   "handles.nkey",
+   "handles.nhandles",
+   "dlllist.ndlls",
+   "handles.nthread",
+   "handles.nsemaphore",
+   "ldrmodules.not_in_load",
+   "ldrmodules.not_in_mem",
+   "handles.ntimer",
+   "handles.nfile",
+   "pslist.avg_threads",
+   "malfind.uniqueInjections"
+  ],
+  [
+   "handles.avg_handles_per_proc",
+   "svcscan.nservices",
+   "svcscan.shared_process_services",
+   "svcscan.kernel_drivers",
+   "dlllist.avg_dlls_per_proc",
+   "pslist.avg_handlers",
+   "handles.nmutant",
+   "handles.nsection",
+   "handles.nkey",
+   "handles.nevent",
+   "handles.nhandles",
+   "dlllist.ndlls",
+   "handles.nsemaphore",
+   "ldrmodules.not_in_load",
+   "handles.ntimer",
+   "ldrmodules.not_in_mem",
+   "handles.nfile",
+   "handles.nthread",
+   "malfind.uniqueInjections",
+   "pslist.avg_threads"
+  ]
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "per_family": {
+  "Ako": {
+   "held": "Ako",
+   "n_programs": 200,
+   "n_snapshots": 2000,
+   "n_benign_test": 5859,
+   "models": {
+    "Stack": {
+     "s1_programs": 200,
+     "s1_detected": 200,
+     "snap_hits": 1992,
+     "prog_all_detected": 198,
+     "prog_any_detected": 200,
+     "earliest_programs": 200,
+     "earliest_detected": 200,
+     "no_s1_programs": 0,
+     "no_s1_detected": 0,
+     "benign_fp": 0
+    },
+    "XGB": {
+     "s1_programs": 200,
+     "s1_detected": 200,
+     "snap_hits": 2000,
+     "prog_all_detected": 200,
+     "prog_any_detected": 200,
+     "earliest_programs": 200,
+     "earliest_detected": 200,
+     "no_s1_programs": 0,
+     "no_s1_detected": 0,
+     "benign_fp": 0
+    },
+    "RF": {
+     "s1_programs": 200,
+     "s1_detected": 200,
+     "snap_hits": 2000,
+     "prog_all_detected": 200,
+     "prog_any_detected": 200,
+     "earliest_programs": 200,
+     "earliest_detected": 200,
+     "no_s1_programs": 0,
+     "no_s1_detected": 0,
+     "benign_fp": 0
+    }
+   },
+   "sec": 7
+  },
+  "Conti": {
+   "held": "Conti",
+   "n_programs": 200,
+   "n_snapshots": 1988,
+   "n_benign_test": 5859,
+   "models": {
+    "Stack": {
+     "s1_programs": 199,
+     "s1_detected": 199,
+     "snap_hits": 1988,
+     "prog_all_detected": 200,
+     "prog_any_detected": 200,
+     "earliest_programs": 200,
+     "earliest_detected": 200,
+     "no_s1_programs": 1,
+     "no_s1_detected": 1,
+     "benign_fp": 0
+    },
+    "XGB": {
+     "s1_programs": 199,
+     "s1_detected": 199,
+     "snap_hits": 1983,
+     "prog_all_detected": 199,
+     "prog_any_detected": 200,
+     "earliest_programs": 200,
+     "earliest_detected": 200,
+     "no_s1_programs": 1,
+     "no_s1_detected": 1,
+     "benign_fp": 0
+    },
+    "RF": {
+     "s1_programs": 199,
+     "s1_detected": 199,
+     "snap_hits": 1988,
+     "prog_all_detected": 200,
+     "prog_any_detected": 200,
+     "earliest_programs": 200,
+     "earliest_detected": 200,
+     "no_s1_programs": 1,
+     "no_s1_detected": 1,
+     "benign_fp": 0
+    }
+   },
+   "sec": 7
+  },
+  "Maze": {
+   "held": "Maze",
+   "n_programs": 176,
+   "n_snapshots": 1958,
+   "n_benign_test": 5859,
+   "models": {
+    "Stack": {
+     "s1_programs": 175,
+     "s1_detected": 175,
+     "snap_hits": 1958,
+     "prog_all_detected": 176,
+     "prog_any_detected": 176,
+     "earliest_programs": 176,
+     "earliest_detected": 176,
+     "no_s1_programs": 1,
+     "no_s1_detected": 1,
+     "benign_fp": 0
+    },
+    "XGB": {
+     "s1_programs": 175,
+     "s1_detected": 175,
+     "snap_hits": 1958,
+     "prog_all_detected": 176,
+     "prog_any_detected": 176,
+     "earliest_programs": 176,
+     "earliest_detected": 176,
+     "no_s1_programs": 1,
+     "no_s1_detected": 1,
+     "benign_fp": 0
+    },
+    "RF": {
+     "s1_programs": 175,
+     "s1_detected": 175,
+     "snap_hits": 1958,
+     "prog_all_detected": 176,
+     "prog_any_detected": 176,
+     "earliest_programs": 176,
+     "earliest_detected": 176,
+     "no_s1_programs": 1,
+     "no_s1_detected": 1,
+     "benign_fp": 0
+    }
+   },
+   "sec": 7
+  },
+  "Pysa": {
+   "held": "Pysa",
+   "n_programs": 192,
+   "n_snapshots": 1717,
+   "n_benign_test": 5859,
+   "models": {
+    "Stack": {
+     "s1_programs": 167,
+     "s1_detected": 167,
+     "snap_hits": 1716,
+     "prog_all_detected": 191,
+     "prog_any_detected": 191,
+     "earliest_programs": 192,
+     "earliest_detected": 191,
+     "no_s1_programs": 25,
+     "no_s1_detected": 24,
+     "benign_fp": 0
+    },
+    "XGB": {
+     "s1_programs": 167,
+     "s1_detected": 167,
+     "snap_hits": 1716,
+     "prog_all_detected": 191,
+     "prog_any_detected": 191,
+     "earliest_programs": 192,
+     "earliest_detected": 191,
+     "no_s1_programs": 25,
+     "no_s1_detected": 24,
+     "benign_fp": 0
+    },
+    "RF": {
+     "s1_programs": 167,
+     "s1_detected": 167,
+     "snap_hits": 1716,
+     "prog_all_detected": 191,
+     "prog_any_detected": 191,
+     "earliest_programs": 192,
+     "earliest_detected": 191,
+     "no_s1_programs": 25,
+     "no_s1_detected": 24,
+     "benign_fp": 0
+    }
+   },
+   "sec": 7
+  },
+  "Shade": {
+   "held": "Shade",
+   "n_programs": 229,
+   "n_snapshots": 2128,
+   "n_benign_test": 5859,
+   "models": {
+    "Stack": {
+     "s1_programs": 211,
+     "s1_detected": 211,
+     "snap_hits": 2128,
+     "prog_all_detected": 229,
+     "prog_any_detected": 229,
+     "earliest_programs": 229,
+     "earliest_detected": 229,
+     "no_s1_programs": 18,
+     "no_s1_detected": 18,
+     "benign_fp": 0
+    },
+    "XGB": {
+     "s1_programs": 211,
+     "s1_detected": 211,
+     "snap_hits": 2128,
+     "prog_all_detected": 229,
+     "prog_any_detected": 229,
+     "earliest_programs": 229,
+     "earliest_detected": 229,
+     "no_s1_programs": 18,
+     "no_s1_detected": 18,
+     "benign_fp": 0
+    },
+    "RF": {
+     "s1_programs": 211,
+     "s1_detected": 211,
+     "snap_hits": 2128,
+     "prog_all_detected": 229,
+     "prog_any_detected": 229,
+     "earliest_programs": 229,
+     "earliest_detected": 229,
+     "no_s1_programs": 18,
+     "no_s1_detected": 18,
+     "benign_fp": 0
+    }
+   },
+   "sec": 7
+  }
+ },
+ "total": {
+  "Stack": {
+   "s1_programs": 952,
+   "s1_detected": 952,
+   "snap_hits": 9782,
+   "prog_all_detected": 994,
+   "prog_any_detected": 996,
+   "earliest_programs": 997,
+   "earliest_detected": 996,
+   "no_s1_programs": 45,
+   "no_s1_detected": 44,
+   "benign_fp": 0
+  },
+  "XGB": {
+   "s1_programs": 952,
+   "s1_detected": 952,
+   "snap_hits": 9785,
+   "prog_all_detected": 995,
+   "prog_any_detected": 996,
+   "earliest_programs": 997,
+   "earliest_detected": 996,
+   "no_s1_programs": 45,
+   "no_s1_detected": 44,
+   "benign_fp": 0
+  },
+  "RF": {
+   "s1_programs": 952,
+   "s1_detected": 952,
+   "snap_hits": 9790,
+   "prog_all_detected": 996,
+   "prog_any_detected": 996,
+   "earliest_programs": 997,
+   "earliest_detected": 996,
+   "no_s1_programs": 45,
+   "no_s1_detected": 44,
+   "benign_fp": 0
+  }
+ }
+}

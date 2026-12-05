@@ -1,0 +1,189 @@
+{
+ "sha256": "624ecb6c9229cf62bd3b8f65d23a2b132760e6bada458aa46eee134a313840c4",
+ "bytes": 18979873,
+ "rows_total": 58596,
+ "feature_columns_total": 55,
+ "constant_features": [
+  "pslist.nprocs64bit",
+  "handles.nport",
+  "svcscan.interactive_process_services"
+ ],
+ "n_features_used": 52,
+ "binary_records": 39089,
+ "ransomware_snapshots": 9791,
+ "benign_records": 29298,
+ "ransomware_programs": 997,
+ "table_4_1": {
+  "Ako": {
+   "programs": 200,
+   "snapshots": 2000,
+   "programs_with_snapshot1": 200
+  },
+  "Conti": {
+   "programs": 200,
+   "snapshots": 1988,
+   "programs_with_snapshot1": 199
+  },
+  "Maze": {
+   "programs": 176,
+   "snapshots": 1958,
+   "programs_with_snapshot1": 175
+  },
+  "Pysa": {
+   "programs": 192,
+   "snapshots": 1717,
+   "programs_with_snapshot1": 167
+  },
+  "Shade": {
+   "programs": 229,
+   "snapshots": 2128,
+   "programs_with_snapshot1": 211
+  },
+  "Total": {
+   "programs": 997,
+   "snapshots": 9791,
+   "programs_with_snapshot1": 952
+  }
+ },
+ "snapshots_per_program": {
+  "1": 9,
+  "2": 8,
+  "3": 7,
+  "4": 15,
+  "5": 7,
+  "6": 11,
+  "7": 2,
+  "8": 5,
+  "9": 8,
+  "10": 902,
+  "12": 1,
+  "13": 2,
+  "20": 20
+ },
+ "programs_without_snapshot1": 45,
+ "programs_without_snapshot1_by_family": {
+  "Pysa": 25,
+  "Shade": 18,
+  "Conti": 1,
+  "Maze": 1
+ },
+ "programs_with_repeated_snapshot1": 29,
+ "programs_with_repeated_indices": 45,
+ "repeated_snapshot1_pairs_identical": 29,
+ "duplicate_extra_copies": {
+  "ransomware": 268,
+  "benign": 67
+ },
+ "records_in_duplicate_vectors": {
+  "ransomware": 536,
+  "benign": 85,
+  "benign_vectors": 18
+ },
+ "single_rules_top": [
+  {
+   "feature": "svcscan.nservices",
+   "acc": 99.68277520530073,
+   "op": "<=",
+   "thr": 389.0,
+   "benign_median": 395.0,
+   "ransomware_median": 389.0
+  },
+  {
+   "feature": "dlllist.avg_dlls_per_proc",
+   "acc": 99.67510041188058,
+   "op": "<=",
+   "thr": 40.74358974,
+   "benign_median": 49.60537843,
+   "ransomware_median": 38.69047619
+  },
+  {
+   "feature": "svcscan.shared_process_services",
+   "acc": 99.62649338688634,
+   "op": "<=",
+   "thr": 116.0,
+   "benign_median": 118.0,
+   "ransomware_median": 116.0
+  },
+  {
+   "feature": "svcscan.kernel_drivers",
+   "acc": 99.54207065926475,
+   "op": "<=",
+   "thr": 221.0,
+   "benign_median": 222.0,
+   "ransomware_median": 221.0
+  },
+  {
+   "feature": "pslist.avg_handlers",
+   "acc": 99.44741487374965,
+   "op": "<=",
+   "thr": 225.225,
+   "benign_median": 289.65499545,
+   "ransomware_median": 208.4390244
+  },
+  {
+   "feature": "handles.avg_handles_per_proc",
+   "acc": 99.41671570006906,
+   "op": "<=",
+   "thr": 225.6,
+   "benign_median": 291.26005155,
+   "ransomware_median": 209.2619048
+  },
+  {
+   "feature": "handles.nmutant",
+   "acc": 98.64411982910794,
+   "op": "<=",
+   "thr": 294.0,
+   "benign_median": 366.0,
+   "ransomware_median": 259.0
+  },
+  {
+   "feature": "handles.nsection",
+   "acc": 98.49574048965182,
+   "op": "<=",
+   "thr": 231.0,
+   "benign_median": 415.0,
+   "ransomware_median": 177.0
+  }
+ ],
+ "n_rules_ge99": 6,
+ "n_rules_ge95": 19,
+ "nservices_median_by_snapshot": {
+  "1": 389.0,
+  "2": 389.0,
+  "3": 389.0,
+  "4": 389.0,
+  "5": 389.0,
+  "6": 389.0,
+  "7": 389.0,
+  "8": 389.0,
+  "9": 389.0,
+  "10": 389.0
+ },
+ "nservices_multi_snapshot_programs": 988,
+ "nservices_no_change": 886,
+ "nservices_changed_end_higher": 82,
+ "service_tuple_share_snapshot1_by_family": {
+  "Ako": 93.5,
+  "Conti": 89.9,
+  "Maze": 92.3,
+  "Pysa": 94.3,
+  "Shade": 88.2
+ },
+ "service_tuple_benign_records": 15,
+ "snapshot1_vs_benign_medians": {
+  "pslist.nproc": {
+   "benign": 42.0,
+   "snapshot1": 42.0
+  },
+  "dlllist.ndlls": {
+   "benign": 2086.0,
+   "snapshot1": 1616.0
+  },
+  "handles.nhandles": {
+   "benign": 12185.0,
+   "snapshot1": 8763.0
+  }
+ },
+ "hashes_under_more_than_one_family": 0,
+ "snapshots_sharing_vector_with_other_family": 6
+}

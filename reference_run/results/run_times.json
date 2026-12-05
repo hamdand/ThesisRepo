@@ -1,0 +1,130 @@
+{
+ "00_environment": {
+  "seconds": 2,
+  "returncode": 0
+ },
+ "01_data_prep": {
+  "seconds": 6,
+  "returncode": 0
+ },
+ "02_binary:base7": {
+  "seconds": 97,
+  "returncode": 0
+ },
+ "02_binary:dedup": {
+  "seconds": 92,
+  "returncode": 0
+ },
+ "02_binary:e1main": {
+  "seconds": 99,
+  "returncode": 0
+ },
+ "02_binary:e1fold": {
+  "seconds": 100,
+  "returncode": 0
+ },
+ "02_binary:gdup": {
+  "seconds": 93,
+  "returncode": 0
+ },
+ "02_binary:gc01": {
+  "seconds": 72,
+  "returncode": 0
+ },
+ "02_binary:gc025": {
+  "seconds": 71,
+  "returncode": 0
+ },
+ "02_binary:gk200": {
+  "seconds": 68,
+  "returncode": 0
+ },
+ "03_lofo": {
+  "seconds": 37,
+  "returncode": 0
+ },
+ "04_family:ladder": {
+  "seconds": 208,
+  "returncode": 0
+ },
+ "04_family:metrics": {
+  "seconds": 49,
+  "returncode": 0
+ },
+ "04_family:sequence": {
+  "seconds": 79,
+  "returncode": 0
+ },
+ "04_family:bound": {
+  "seconds": 94,
+  "returncode": 0
+ },
+ "04_family:tuned_stack": {
+  "seconds": 404,
+  "returncode": 0
+ },
+ "04_family:per_snapshot": {
+  "seconds": 28,
+  "returncode": 0
+ },
+ "04_family:checks": {
+  "seconds": 1,
+  "returncode": 0
+ },
+ "04_family:confound": {
+  "seconds": 96,
+  "returncode": 0
+ },
+ "05_validity:e3": {
+  "seconds": 7,
+  "returncode": 0
+ },
+ "05_validity:e1": {
+  "seconds": 30,
+  "returncode": 0
+ },
+ "05_validity:e2": {
+  "seconds": 10,
+  "returncode": 0
+ },
+ "05_validity:e4": {
+  "seconds": 182,
+  "returncode": 0
+ },
+ "05_validity:s1": {
+  "seconds": 12,
+  "returncode": 0
+ },
+ "05_validity:s5": {
+  "seconds": 241,
+  "returncode": 0
+ },
+ "05_validity:s6": {
+  "seconds": 183,
+  "returncode": 0
+ },
+ "05_validity:s7": {
+  "seconds": 68,
+  "returncode": 0
+ },
+ "05_validity:s8": {
+  "seconds": 103,
+  "returncode": 0
+ },
+ "05_validity:s9": {
+  "seconds": 21,
+  "returncode": 0
+ },
+ "06_adversarial": {
+  "seconds": 62,
+  "returncode": 0
+ },
+ "07_onnx:20": {
+  "seconds": 15,
+  "returncode": 0
+ },
+ "07_onnx:52": {
+  "seconds": 17,
+  "returncode": 0
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "features": 20,
+ "max_abs_diff": 1.0681570762893777e-06,
+ "rows_diff_gt_1e-4": 0,
+ "label_flips": 0,
+ "rows": 39089,
+ "full_data_acc_onnx": 1.0,
+ "onnx_bytes": 55918,
+ "selected_features": [
+  "dlllist.avg_dlls_per_proc",
+  "svcscan.nservices",
+  "handles.avg_handles_per_proc",
+  "svcscan.process_services",
+  "svcscan.shared_process_services",
+  "handles.nevent",
+  "pslist.avg_threads",
+  "ldrmodules.not_in_load",
+  "handles.nmutant",
+  "handles.nthread",
+  "malfind.uniqueInjections",
+  "dlllist.ndlls",
+  "callbacks.ncallbacks",
+  "psxview.not_in_session_false_avg",
+  "handles.ndirectory",
+  "pslist.avg_handlers",
+  "ldrmodules.not_in_init",
+  "ldrmodules.not_in_load_avg",
+  "handles.nfile",
+  "psxview.not_in_ethread_pool_false_avg"
+ ]
+}

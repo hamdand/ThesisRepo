@@ -1,0 +1,15 @@
+{
+ "note": "RECONSTRUCTED: original code not saved. Separability = distance between class centroids / mean distance of records to their own class centroid, after standardisation (families: mean over all centroid pairs).",
+ "hashes_under_more_than_one_family": 0,
+ "snapshots_sharing_vector_with_other_family": 6,
+ "families": {
+  "within": 4.885995959665726,
+  "between": 1.3377073463280542,
+  "ratio": 0.2737839649011034
+ },
+ "ransomware_vs_benign": {
+  "within": 4.7116172907176,
+  "between": 7.420491022681105,
+  "ratio": 1.5749350095348964
+ }
+}
