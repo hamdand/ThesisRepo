@@ -1,0 +1,50 @@
+{
+ "sep95": [
+  "svcscan.nservices",
+  "dlllist.avg_dlls_per_proc",
+  "svcscan.shared_process_services",
+  "svcscan.kernel_drivers",
+  "pslist.avg_handlers",
+  "handles.avg_handles_per_proc",
+  "handles.nmutant",
+  "handles.nsection",
+  "handles.nevent",
+  "handles.nkey",
+  "handles.nhandles",
+  "dlllist.ndlls",
+  "handles.nsemaphore",
+  "ldrmodules.not_in_load",
+  "ldrmodules.not_in_mem",
+  "handles.nthread",
+  "handles.ntimer",
+  "ldrmodules.not_in_init",
+  "handles.nfile"
+ ],
+ "results": {
+  "all 52": {
+   "k": 52,
+   "acc": 46.7572260238995,
+   "bal": 46.31737713847329
+  },
+  "svcscan only (6)": {
+   "k": 6,
+   "acc": 25.308957205596975,
+   "bal": 24.456035731619977
+  },
+  "without svcscan (46)": {
+   "k": 46,
+   "acc": 46.85936063731999,
+   "bal": 46.40791561031584
+  },
+  "only the 19 class-separating features": {
+   "k": 19,
+   "acc": 46.28740680216525,
+   "bal": 45.781429370946256
+  },
+  "without the 19 class-separating features": {
+   "k": 33,
+   "acc": 42.51863956694924,
+   "bal": 42.169659884071784
+  }
+ }
+}

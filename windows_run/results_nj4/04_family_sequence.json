@@ -1,0 +1,15 @@
+{
+ "all_10_snapshots": {
+  "n_samples": 997,
+  "n_features": 260,
+  "LightGBM": 51.45436308926781,
+  "RF": 49.44834503510532
+ },
+ "early_snap_1to3": {
+  "n_samples": 973,
+  "n_features": 260,
+  "LightGBM": 47.89311408016444,
+  "RF": 46.86536485097636
+ },
+ "snapshot_majority_vote": 50.55165496489469
+}

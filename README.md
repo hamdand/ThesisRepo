@@ -59,6 +59,10 @@ run_all.py                 runs every step in order, records run times, then run
 07_onnx_export.py          ONNX export + benchmark samples                   -> results/07_onnx_<20|52>.json, results/onnx/
 compare.py                 compares results/*.json with Chapter 4            -> results/compare_report.md / .json
 reference_run/             JSON results, run times, environment and compare report of the Linux test run
+windows_run/               JSON results, run times and environment of the Windows 11 runs (results_nj2/, results_nj4/)
+                           and the compare.py reports of 25 Nov 2026 (compare_2026-11-25/)
+08_nested_sensitivity.py   sensitivity check of the nested validation (Appendix B) -> results/08_nested_sensitivity.json
+sensitivity_run/           output, environment record and report of that check (Linux, 9 Dec 2026)
 thesis/common.py           shared loader, groups, folds, single-feature rule
 csharp/LatencyBenchmark/   Program.cs (Table 4.11) + .csproj
 csharp/LatencyCompare/     ProgramCompare.cs (Table 4.12) + .csproj
@@ -211,3 +215,18 @@ These points are known from the test run of this package and from the thesis rec
    No conclusion of the thesis changes (the early window still gives no gain larger than the fold SD).
    The expected values in `compare.py` were updated accordingly, and `reference_run/results/compare_report.md`
    now reads 696 / 0.
+
+## Additional evidence (Appendix B)
+
+- `windows_run/results_nj2/` and `windows_run/results_nj4/`: the result JSON files, `run_times.json` and
+  `00_environment.json` of the Windows 11 runs of point 8 (`--n-jobs 2` and `--n-jobs 4`), copied unchanged
+  (CRLF line endings as written on Windows). Per-fold files (`work/`), ONNX models and CSV samples are not included.
+- `windows_run/compare_2026-11-25/`: reports of the updated `compare.py` (SHA-256
+  `d6c267e3bf6839df3d019536f29e06ea973c6daffbe34ade3d4253e6e868712d`) on copies of the result folders, generated
+  25 Nov 2026: `compare_report_ref.md` (reference run, MATCH 696), `compare_report_nj2.md` (MATCH 627, DIFF 69) and
+  `compare_report_nj4.md` (MATCH 617, DIFF 79); 0 MISSING and 0 ERROR in each.
+- `08_nested_sensitivity.py` and `sensitivity_run/`: sensitivity check of the placement of SHAP feature selection in
+  the nested validation (Protocol A = `02_binary_nested.py --variant base7` as control; Protocol B = SHAP selection
+  inside each inner split). Run on Linux (Python 3.13.18, 2 CPUs, `--n-jobs 2`) on HEAD `0d5cccf`, 9 Dec 2026.
+  The script sits in the root because it imports `thesis.common` and reads `reference_run/results/02_binary_base7.json`.
+  `sensitivity_run/08_nested_sensitivity_results.json` is the file the script writes as `results/08_nested_sensitivity.json`.
